@@ -9,10 +9,10 @@ const nextConfig = {
   // The previous website is retired; its URLs lead to the new homepage.
   async redirects() {
     return retiredRoutes.flatMap(route => [
-      { source: `/${route}`, destination: '/', permanent: true },
+      ...(route === 'services' ? [] : [{ source: `/${route}`, destination: '/', permanent: true }]),
       {
         // This service now has its own page; other retired service URLs still redirect.
-        source: route === 'services' ? '/services/:path((?!carpet-cleaning/?$).*)' : `/${route}/:path*`,
+        source: route === 'services' ? '/services/:path((?!carpet-cleaning/?$).+)' : `/${route}/:path*`,
         destination: '/',
         permanent: true,
       },

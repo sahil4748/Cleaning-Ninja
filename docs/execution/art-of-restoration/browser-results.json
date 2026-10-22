@@ -1,0 +1,22 @@
+{
+  "stats": {
+    "startTime": "2026-10-22T02:14:42.430Z",
+    "duration": 32859.635,
+    "expected": 24,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "browserProjects": [
+    "chromium",
+    "firefox",
+    "webkit"
+  ],
+  "widths": [
+    320,
+    390,
+    768,
+    1440
+  ],
+  "scope": "Local production build; synthetic requests only; no live provider delivery tested"
+}
