@@ -155,7 +155,6 @@ export default function RestorationFilm({
         ) : (
           <Play size={14} aria-hidden />
         )}
-        {failed ? "Film unavailable" : playing ? "Pause film" : "Play film"}
       </button>
     </div>
   );

@@ -267,3 +267,24 @@ test("disclosure layout changes preserve downstream reveal visibility", async ({
     )
     .toBe("1");
 });
+
+test("homepage header opens services across mobile and desktop, with clean film controls and quote copy", async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  for (const width of [320, 390, 768, 1440]) {
+    await page.setViewportSize({ width, height: 900 });
+    await page.goto("/");
+    const menu = page.getByRole("button", { name: "Open menu" });
+    if (await menu.isVisible()) {
+      await menu.click();
+      await page.locator("#rs-menu").getByRole("link", { name: "Services", exact: true }).click();
+    } else {
+      await page.getByRole("navigation", { name: "Primary" }).getByRole("link", { name: "Services", exact: true }).click();
+    }
+    await expect(page).toHaveURL(/\/services$/);
+    await expect(page.locator(".ar-film-control").first()).toHaveText("");
+    await expect(page.getByRole("button", { name: "Play opening room film" })).toBeVisible();
+    await expect(page.locator("#ar-date-help")).toHaveCount(0);
+    await expect(page.locator("#ar-date")).not.toHaveAttribute("aria-describedby", /ar-date-help/);
+    await noOverflow(page);
+  }
+});

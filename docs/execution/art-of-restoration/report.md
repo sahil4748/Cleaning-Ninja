@@ -74,3 +74,11 @@ All submissions used synthetic data. The local server intentionally has provider
 The screenshot directory also contains collection, process, packages, quote and final-frame captures at all three required sizes. The preview requires this local server to stay running; it is not a public Vercel deployment.
 
 To reproduce: run `npm ci`, `npm run build`, start `next start` on isolated port 8136 with provider credentials disabled, then `npx playwright test --config docs/execution/art-of-restoration/playwright.config.ts`. Capture evidence with `npx tsx docs/execution/art-of-restoration/capture.ts`.
+
+## Owner-requested release follow-up — 22 October 2026
+
+The owner subsequently authorised merging to main and production deployment for feedback. This supersedes the original preview-only restriction above. The page remains at `/services`; the homepage desktop header and mobile menu Services links now open that route. No other homepage content was changed.
+
+Removed visible Play/Pause film text while preserving accessible icon controls and 44px touch targets. Removed the preferred-date/Brisbane-time paragraph and its obsolete accessible-description reference. Date processing and the quote API contract remain unchanged.
+
+The release candidate passed the production build, typecheck, lint (0 errors, 62 inherited warnings), 23 unit tests, and 27 Playwright cases across Chromium, Firefox and WebKit. The expanded suite verifies header navigation, all eleven services, image loading, quote flows, media behavior and overflow at 320, 390, 768 and 1440px. Updated full-page and section screenshots record the revised UI. Live verification is performed after deployment; no real lead is submitted.

@@ -252,7 +252,7 @@ export default function Restore() {
       <header className={`rs-nav${navSolid ? " is-solid" : ""}${bright ? " is-bright" : ""}`}>
         <Link href="/" aria-label="Cleaning Ninja home" className="rs-nav-home"><Wordmark /></Link>
         <nav className="rs-nav-links" aria-label="Primary">
-          <a href="#services" onClick={(e) => { e.preventDefault(); go("services"); }}>Services</a>
+          <Link href="/services">Services</Link>
           <a href="#offers" onClick={(e) => { e.preventDefault(); go("offers"); }}>Offers</a>
           <a href="#process" onClick={(e) => { e.preventDefault(); go("process"); }}>Process</a>
           <a href="#questions" onClick={(e) => { e.preventDefault(); go("questions"); }}>Questions</a>
@@ -265,6 +265,7 @@ export default function Restore() {
       </header>
       <div id="rs-menu" className="rs-menu" hidden={!menu}>
         {[["services", "Services"], ["offers", "Offers"], ["process", "Process"], ["questions", "Questions"]].map(([id, label]) => (
+          id === "services" ? <Link key={id} href="/services" onClick={() => setMenu(false)}>{label}</Link> :
           <a key={id} href={`#${id}`} onClick={(e) => { e.preventDefault(); go(id); }}>{label}</a>
         ))}
         <button className="rs-btn" onClick={() => toQuote(selection)}>Get a free quote <Arrow /></button>

@@ -1,8 +1,8 @@
 {
   "stats": {
-    "startTime": "2026-10-22T02:14:42.430Z",
-    "duration": 32859.635,
-    "expected": 24,
+    "startTime": "2026-10-22T02:24:46.438Z",
+    "duration": 30479.298000000003,
+    "expected": 27,
     "skipped": 0,
     "unexpected": 0,
     "flaky": 0
@@ -18,5 +18,5 @@
     768,
     1440
   ],
-  "scope": "Local production build; synthetic requests only; no live provider delivery tested"
+  "scope": "Release candidate: local production build; synthetic requests only; homepage desktop/mobile header navigation included"
 }

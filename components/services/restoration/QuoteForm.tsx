@@ -311,7 +311,7 @@ export default function QuoteForm({
             id="ar-date"
             name="date"
             type="date"
-            {...fieldProps("date", "ar-date-help")}
+            {...fieldProps("date")}
           />
           {error("date")}
         </label>
@@ -328,10 +328,6 @@ export default function QuoteForm({
           {error("description")}
         </label>
       </div>
-      <p className="ar-form-note" id="ar-date-help">
-        Your preferred date is a request in Brisbane time. Availability and
-        booking are confirmed separately.
-      </p>
       <div className="ar-form-actions">
         <button
           className="ar-button ar-submit"
