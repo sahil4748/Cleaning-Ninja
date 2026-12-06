@@ -12,7 +12,8 @@ const TONES: Record<GleamioLogoTone, CSSProperties> = {
 }
 
 const VIEWBOX: Record<GleamioLogoVariant, string> = {
-  horizontal: '-26 -40 673.5 236',
+  // Artwork padding trimmed so the lockup can be sized by its visible ink.
+  horizontal: '-6 -16 633.5 202',
   wordmark: '-14 -24 649.5 152',
   mark: '-4 -16 112 122',
 }
@@ -21,7 +22,7 @@ export const BRAND_NAME = 'Gleamio Carpet Cleaning'
 
 /**
  * Gleamio logo as inline SVG. Colours come from CSS variables (--gl-h0.., --gl-m0..)
- * set by `tone`; a parent may override them to restyle the logo by state.
+ * set by `tone` (switch the prop to restyle by state).
  * Pass `decorative` when the logo sits inside a link/element that already names it.
  */
 export function GleamioLogo({

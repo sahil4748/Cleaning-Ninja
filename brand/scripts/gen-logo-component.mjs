@@ -48,7 +48,7 @@ const m = tokenise(mDark, mLight, 'm')
 const ruleAt = h.markup.search(/<path fill="var\(--gl-h\d+\)" d="M[\d.]+ 13\d/)
 if (ruleAt < 0) throw new Error('could not locate the rule under the wordmark')
 const wordmark = h.markup.slice(0, ruleAt)
-const [hx, hy, hw] = viewBox(hDark).split(/\s+/).map(Number)
+const [hx, hy, hw, hh] = viewBox(hDark).split(/\s+/).map(Number)
 
 const vars = (roles, prefix, tone) => roles.map((r, i) => `'--gl-${prefix}${i}': '${r[tone]}'`).join(', ')
 
@@ -66,7 +66,8 @@ const TONES: Record<GleamioLogoTone, CSSProperties> = {
 }
 
 const VIEWBOX: Record<GleamioLogoVariant, string> = {
-  horizontal: '${viewBox(hDark)}',
+  // Artwork padding trimmed so the lockup can be sized by its visible ink.
+  horizontal: '${hx + 20} ${hy + 24} ${hw - 40} ${hh - 34}',
   wordmark: '${hx + 12} ${hy + 16} ${hw - 24} 152',
   mark: '${viewBox(mDark)}',
 }
