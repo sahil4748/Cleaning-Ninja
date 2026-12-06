@@ -235,8 +235,8 @@
 }
 @media (max-width: 767px) {
   .home-prototype.home-candidate .candidate-hero { --d-inset: 24px; --d-type: clamp(40px, 10.8vw, 62px); --d-step: 10px; --d-title-top: clamp(108px, 13.6svh, 132px); min-height: 568px; height: 100svh; }
-  .home-candidate .candidate-hero .ninja-media img { object-position: 0% 50%; }
-  .home-candidate .candidate-hero .ninja-media::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, #080c124d 0%, #080c124d 35%, #080c1200 65%); }
+  .home-candidate .candidate-hero .brand-media img { object-position: 0% 50%; }
+  .home-candidate .candidate-hero .brand-media::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, #080c124d 0%, #080c124d 35%, #080c1200 65%); }
   .home-candidate .candidate-hero .lab-eyebrow { top: calc(var(--d-title-top) - 28px); }
   .home-prototype.home-candidate .candidate-hero .lab-title { font-size: var(--d-type); line-height: 1.03; text-shadow: 0 2px 12px #080c1266; }
   .home-candidate .candidate-hero .lab-details { left: 24px; top: calc(var(--d-title-top) + var(--d-type) * 2.06 + 24px); width: 170px; gap: 24px; }
@@ -258,7 +258,7 @@
 
 /* Cinematic enhancement: the same source plane and refined architectural mask.
    H-01 and the DOM never leave; a short clipped handoff reveals only the room. */
-.candidate-hero .ninja-media { container-type: size; }
+.candidate-hero .brand-media { container-type: size; }
 .home-candidate .candidate-hero .h03-masked { width: max(100%, 179.166667cqh); }
 @media (min-width: 1200px) and (prefers-reduced-motion: no-preference) {
   .candidate-hero .h03-masked[data-ready="true"] { animation: hero-threshold-cut 650ms cubic-bezier(.22,.7,.18,1) both; }
@@ -268,7 +268,7 @@
   to { clip-path: polygon(0 0,118% 0,100% 100%,0 100%); }
 }
 @media (max-width: 767px) and (prefers-reduced-motion: no-preference) {
-  .candidate-hero [data-settle="true"] .ninja-resolved { animation: hero-camera-settle 4s cubic-bezier(.22,.7,.18,1) forwards; transform-origin: 0% 50%; }
+  .candidate-hero [data-settle="true"] .brand-resolved { animation: hero-camera-settle 4s cubic-bezier(.22,.7,.18,1) forwards; transform-origin: 0% 50%; }
 }
 @keyframes hero-camera-settle { from { transform: none; } to { transform: scale(1.006) translateY(-1px); } }
 

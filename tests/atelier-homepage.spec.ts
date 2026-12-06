@@ -331,7 +331,7 @@ test("matching legal pages retain content, home navigation and noindex", async (
       await page.locator("meta[name=robots]").getAttribute("content"),
     ).toContain("noindex");
     await page
-      .getByRole("link", { name: "Cleaning Ninja home" })
+      .getByRole("link", { name: "Gleamio Carpet Cleaning home" })
       .first()
       .click();
     await expect(page.locator("h1")).toHaveText("A lighterkind of living.");

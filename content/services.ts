@@ -1,7 +1,7 @@
 import { getService } from './service-catalogue'
 
 /**
- * Cleaning Ninja — services taxonomy.
+ * Gleamio Carpet Cleaning — services taxonomy.
  *
  * Legacy preview details only; service-catalogue.ts owns approved identity.
  * Prices, methods and inclusions below are unverified and excluded from AI/new pages. Imported by the homepage

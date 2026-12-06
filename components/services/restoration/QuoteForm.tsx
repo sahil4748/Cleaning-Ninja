@@ -164,7 +164,7 @@ export default function QuoteForm({
       if (result.status === "accepted") {
         setAccepted(true);
         setStatus(
-          "We've received your quote request. Cleaning Ninja will contact you about your enquiry. This is not a confirmed booking.",
+          "We've received your quote request. Gleamio Carpet Cleaning will contact you about your enquiry. This is not a confirmed booking.",
         );
       } else
         setStatus(
@@ -359,7 +359,7 @@ export default function QuoteForm({
       <noscript>
         <p className="ar-form-note">
           To request a quote without JavaScript,{" "}
-          <a href="mailto:contact@cleaningninja.co">email Cleaning Ninja</a>{" "}
+          <a href="mailto:contact@cleaningninja.co">email Gleamio Carpet Cleaning</a>{" "}
           with your name, phone number, suburb and cleaning requirements.
         </p>
       </noscript>

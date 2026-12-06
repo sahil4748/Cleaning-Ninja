@@ -250,7 +250,7 @@ export default function Restore() {
     <div className="rs">
       <a className="rs-skip" href="#main">Skip to content</a>
       <header className={`rs-nav${navSolid ? " is-solid" : ""}${bright ? " is-bright" : ""}`}>
-        <Link href="/" aria-label="Cleaning Ninja home" className="rs-nav-home"><Wordmark /></Link>
+        <Link href="/" aria-label="Gleamio Carpet Cleaning home" className="rs-nav-home"><Wordmark /></Link>
         <nav className="rs-nav-links" aria-label="Primary">
           <Link href="/services">Services</Link>
           <a href="#offers" onClick={(e) => { e.preventDefault(); go("offers"); }}>Offers</a>
@@ -273,7 +273,7 @@ export default function Restore() {
 
       <main id="main">
         {/* ARRIVAL → TENSION → TRANSFORMATION → CALM */}
-        <section className="rs-scene" ref={scene} data-beat="hero" id="home" aria-label="Cleaning Ninja">
+        <section className="rs-scene" ref={scene} data-beat="hero" id="home" aria-label="Gleamio Carpet Cleaning">
           <div className="rs-stage">
             <picture className="rs-still">
               <source media="(max-aspect-ratio: 1/1)" srcSet={stageSources.tall[0]} />
@@ -494,7 +494,7 @@ export default function Restore() {
           <a className="rs-footer-mail" href="mailto:contact@cleaningninja.co"><span className="rs-mail-icon"><Mail size={20} strokeWidth={1.6} aria-hidden /></span>contact@cleaningninja.co</a>
         </div>
         <div className="rs-footer-bottom">
-          <p>© Cleaning Ninja</p>
+          <p>© Gleamio Carpet Cleaning</p>
           <nav aria-label="Legal">
             <Link href="/legal/privacy">Privacy</Link>
             <Link href="/legal/terms">Offer conditions</Link>

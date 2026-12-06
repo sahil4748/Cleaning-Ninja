@@ -196,7 +196,7 @@ export default function ServiceDetail({
                     Every booking. <span className="text-olive italic">No upsells.</span>
                   </Heading>
                   <Body variant="body-l" className="text-charcoal/75" measure>
-                    A flat-rate {service.name.toLowerCase()} from Cleaning Ninja includes every line below. If we missed a spot, we come back free — that's the deal.
+                    A flat-rate {service.name.toLowerCase()} from Gleamio Carpet Cleaning includes every line below. If we missed a spot, we come back free — that's the deal.
                   </Body>
                 </Stack>
               </FadeUp>
@@ -462,7 +462,7 @@ export default function ServiceDetail({
                   },
                   {
                     icon: MapPin,
-                    title: 'Local Ninjas',
+                    title: 'Local cleaners',
                     desc: 'Every cleaner lives in the city they service. No travel charges, no convoys from a depot 90 minutes away.',
                   },
                   {
@@ -507,7 +507,7 @@ export default function ServiceDetail({
                 {service.name} in your suburb.
               </Heading>
               <Body variant="body" className="text-charcoal/75 mt-3" measure>
-                Local Ninjas, six metros, hundreds of suburbs. We list the most-booked below — but if your suburb isn't here, we still likely cover it. Just check the booking flow.
+                Local cleaners, six metros, hundreds of suburbs. We list the most-booked below — but if your suburb isn't here, we still likely cover it. Just check the booking flow.
               </Body>
             </div>
           </FadeUp>

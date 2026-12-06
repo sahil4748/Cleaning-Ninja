@@ -51,7 +51,7 @@ export default function Quote({
     details: "",
   });
   const emailBody = [
-    "Hello Cleaning Ninja, I'd like a free quote.",
+    "Hello Gleamio Carpet Cleaning, I'd like a free quote.",
     `Service: ${selection.service}`,
     selection.packageName ? `Package: ${selection.packageName}` : "",
     `Name: ${summary.name}`,
@@ -134,7 +134,7 @@ export default function Quote({
               {summary.details && <p>{summary.details}</p>}
             </div>
             <p className="at-enquiry-instruction">
-              Open your email app to send these details to Cleaning Ninja. Your
+              Open your email app to send these details to Gleamio Carpet Cleaning. Your
               enquiry has not been sent yet.
             </p>
             <a className="at-button" href={enquiryHref}>

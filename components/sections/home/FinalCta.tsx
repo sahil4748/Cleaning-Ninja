@@ -49,7 +49,7 @@ export default function FinalCta() {
           aria-hidden="true"
           className="font-display font-bold text-[clamp(160px,40vw,520px)] leading-[0.85] tracking-[-0.06em] text-cream/[0.045]"
         >
-          Ninja
+          Gleamio
         </span>
       </Parallax>
 

@@ -15,7 +15,7 @@ import { JOURNAL } from '@/content/journal'
 import { breadcrumbSchema } from '@/lib/schema'
 
 export const metadata: Metadata = {
-  title: 'The Cleaning Ninja Journal — Bond, NDIS, Eco, Pricing',
+  title: 'The Gleamio Carpet Cleaning Journal — Bond, NDIS, Eco, Pricing',
   description:
     'Plain-English articles on residential cleaning in Australia: move-out cleaning, pricing, product choices, support cleaning, short-stays and fabric care.',
   keywords: [

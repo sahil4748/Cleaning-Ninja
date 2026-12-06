@@ -18,11 +18,11 @@ const serif = Instrument_Serif({
 const description =
   "Order, restored. Carpet, upholstery, rug, leather, tile and commercial cleaning, with selected packages and a free personalised quote.";
 export const metadata: Metadata = {
-  title: { absolute: "Cleaning Ninja — Carpet & Upholstery Cleaning" },
+  title: { absolute: "Gleamio Carpet Cleaning — Carpet & Upholstery Cleaning" },
   description,
   alternates: { canonical: "/" },
   openGraph: {
-    title: "Cleaning Ninja — Carpet & Upholstery Cleaning",
+    title: "Gleamio Carpet Cleaning — Carpet & Upholstery Cleaning",
     description,
     url: "/",
     images: [
@@ -30,13 +30,13 @@ export const metadata: Metadata = {
         url: "/og-logo-card-1200x630.png",
         width: 1200,
         height: 630,
-        alt: "Cleaning Ninja",
+        alt: "Gleamio Carpet Cleaning",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Cleaning Ninja — Carpet & Upholstery Cleaning",
+    title: "Gleamio Carpet Cleaning — Carpet & Upholstery Cleaning",
     description,
     images: ["/og-logo-card-1200x630.png"],
   },

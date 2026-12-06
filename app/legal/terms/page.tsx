@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import LegalPage from "@/components/homepage/renewal/LegalPage";
 export const metadata: Metadata = {
-  title: "Quotes & Offer Conditions — Cleaning Ninja",
+  title: "Quotes & Offer Conditions — Gleamio Carpet Cleaning",
   description:
     "What to consider when choosing a cleaning package and requesting a quote.",
   robots: { index: false, follow: false },
@@ -17,7 +17,7 @@ export default function TermsPage() {
       <p>
         Your quote is tailored to your space. The final price depends on room or
         item sizes, material, condition, access and the work required. Ask
-        Cleaning Ninja to confirm the applicable package offer, inclusions, any
+        Gleamio Carpet Cleaning to confirm the applicable package offer, inclusions, any
         extras and the total price before proceeding.
       </p>
       <h2>Selected package offers</h2>
@@ -52,7 +52,7 @@ export default function TermsPage() {
       <p>
         Preparing or sending an enquiry does not confirm a booking. A requested
         date is not confirmed availability. Agree the service arrangements,
-        final price and payment terms with Cleaning Ninja before work begins.
+        final price and payment terms with Gleamio Carpet Cleaning before work begins.
       </p>
       <h2>Cleaning outcomes</h2>
       <p>
@@ -63,7 +63,7 @@ export default function TermsPage() {
       </p>
       <h2>Changes to your plans</h2>
       <p>
-        Contact Cleaning Ninja to discuss changes to an agreed service. Ask for
+        Contact Gleamio Carpet Cleaning to discuss changes to an agreed service. Ask for
         the cancellation, rescheduling, access and payment conditions that apply
         before confirming a booking.
       </p>

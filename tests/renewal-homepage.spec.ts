@@ -302,7 +302,7 @@ test("review prepares an accurate email draft without sending data or confirming
   );
   expect(draft.searchParams.get("body")).toBe(
     [
-      "Hello Cleaning Ninja, I would like a quote.",
+      "Hello Gleamio Carpet Cleaning, I would like a quote.",
       "",
       "Service: Leather cleaning",
       "Selected package: 5-seat leather lounge",

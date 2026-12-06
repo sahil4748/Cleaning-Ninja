@@ -1,5 +1,5 @@
 /**
- * Cleaning Ninja — service coverage.
+ * Gleamio Carpet Cleaning — service coverage.
  *
  * Six metros at launch. Each city has its own /service-areas/[city] page and
  * top-suburb landing pages at /service-areas/[city]/[suburb] for SEO.

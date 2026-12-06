@@ -10,7 +10,7 @@ for (const [width, height] of [[320, 568], [375, 812], [390, 844], [430, 932], [
     const image = page.locator('.home-hero img')
     await image.evaluate((element: HTMLImageElement) => element.decode())
     expect(await image.evaluate((element: HTMLImageElement) => element.currentSrc)).toContain(width < 768 ? 'hf_20260927_092222_11c8acc0' : 'hf_20260927_084053_c4d57005')
-    await expect(page.locator('.home-hero .home-eyebrow')).toHaveText('CLEANING NINJA')
+    await expect(page.locator('.home-hero .home-eyebrow')).toHaveText('GLEAMIO CARPET CLEANING')
     await expect(page.locator('.home-hero-description')).toHaveText('Cleaning services across major Australian cities, with a simple quote-first process.')
     for (const selector of ['.home-header', '.home-hero h1', '.home-hero-description', '.home-hero .home-button']) {
       await expect(page.locator(selector)).toBeInViewport({ ratio: 1 })
@@ -22,7 +22,7 @@ for (const [width, height] of [[320, 568], [375, 812], [390, 844], [430, 932], [
     await expect(page.locator('.home-sticky-quote')).toBeHidden()
     await expect(page.locator('.h02-cut-preview')).toHaveCount(0)
     await expect(page.locator('a[href^="tel:"]')).toHaveCount(0)
-    await expect(page.locator('.home-hero .ninja-resolved')).toHaveCSS('transform', 'none')
+    await expect(page.locator('.home-hero .brand-resolved')).toHaveCSS('transform', 'none')
     // H-02 must never leak into the lower signature section.
     expect(await page.locator('.home-signature img').first().getAttribute('src')).toContain('hero-mobile')
     console.log('H02_COMPOSITION', JSON.stringify({ width, height, lines, title: await page.locator('.home-hero h1').boundingBox(), cta: await page.locator('.h01-quote').boundingBox() }))
@@ -45,7 +45,7 @@ for (const reducedMotion of ['no-preference', 'reduce'] as const) {
     await expect(hero).toHaveCSS('outline-style', 'solid')
     if (reducedMotion === 'reduce') {
       await expect(header).toHaveCSS('transition-duration', '0s')
-      await expect(page.locator('.home-hero .ninja-resolved')).toHaveCSS('animation-name', 'none')
+      await expect(page.locator('.home-hero .brand-resolved')).toHaveCSS('animation-name', 'none')
     }
     await page.screenshot({ path: `test-results/h02-focus-${reducedMotion}.png` })
     await page.evaluate(() => scrollTo({ top: 96, behavior: 'instant' }))

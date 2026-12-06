@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test'
 
-test.describe('Cleaning Ninja — Booking Flow E2E Suite', () => {
+test.describe('Gleamio Carpet Cleaning — Booking Flow E2E Suite', () => {
 
   test('progress through the existing prototype without claiming durable acceptance', async ({ page }) => {
     // Navigate to the booking page
@@ -52,7 +52,7 @@ test.describe('Cleaning Ninja — Booking Flow E2E Suite', () => {
     await continueBtn.click()
 
     // --- STEP 5: Cleaner Selection ---
-    await expect(page.locator('text=Pick a Ninja.')).toBeVisible()
+    await expect(page.locator('text=Pick a cleaner.')).toBeVisible()
     
     // Auto-assign is selected by default, click continue
     await continueBtn.click()

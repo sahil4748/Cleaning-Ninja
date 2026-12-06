@@ -39,10 +39,10 @@ export default function RestorationPage() {
         Skip to content
       </a>
       <header className="ar-header">
-        <Link href="/" className="ar-logo" aria-label="Cleaning Ninja home">
+        <Link href="/" className="ar-logo" aria-label="Gleamio Carpet Cleaning home">
           <Image
             src="/branding/logo-dark.svg"
-            alt="Cleaning Ninja"
+            alt="Gleamio Carpet Cleaning"
             width={1856}
             height={409}
           />
@@ -64,7 +64,7 @@ export default function RestorationPage() {
         <section className="ar-hero" aria-labelledby="ar-title">
           <div className="ar-hero-top">
             <p className="ar-eyebrow">The art of restoration</p>
-            <p className="ar-hero-edition">Cleaning Ninja / Our services</p>
+            <p className="ar-hero-edition">Gleamio Carpet Cleaning / Our services</p>
           </div>
           <h1 id="ar-title">
             <span>EVERY SPACE.</span>
@@ -186,7 +186,7 @@ export default function RestorationPage() {
       </main>
       <footer className="ar-footer">
         <div className="ar-footer-top">
-          <span className="ar-eyebrow">Cleaning Ninja</span>
+          <span className="ar-eyebrow">Gleamio Carpet Cleaning</span>
           <a href="#ar-main" className="ar-back">
             Back to top
             <ArrowUpRight size={16} aria-hidden />
@@ -201,7 +201,7 @@ export default function RestorationPage() {
           <Link href="/" className="ar-footer-logo">
             <Image
               src="/branding/logo-dark.svg"
-              alt="Cleaning Ninja home"
+              alt="Gleamio Carpet Cleaning home"
               width={1856}
               height={409}
             />

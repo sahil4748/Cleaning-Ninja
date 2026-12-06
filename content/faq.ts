@@ -1,5 +1,5 @@
 /**
- * Cleaning Ninja — FAQ.
+ * Gleamio Carpet Cleaning — FAQ.
  *
  * Optimised for featured snippets via FAQPage JSON-LD schema. Each Q is a
  * single search query; each A is the shortest correct answer that still
@@ -13,7 +13,7 @@ export interface FaqItem {
 
 export const FAQS: FaqItem[] = [
   {
-    question: 'How much does a cleaning ninja booking actually cost?',
+    question: 'How much does a Gleamio booking actually cost?',
     answer:
       'Flat-rate, no surprises. Regular cleans from $129 (1 bed/1 bath) to $359 (5 bed/3 bath). End-of-lease from $295 to $875+. Prices vary by city — Melbourne and Brisbane sit ~15% under Sydney; Adelaide ~20% under. Every quote on this website is a real booking price, not a guess.',
   },
@@ -43,7 +43,7 @@ export const FAQS: FaqItem[] = [
       'NDIS and support-cleaning requests can be sent through the contact form. The team will confirm the booking requirements before accepting the job.',
   },
   {
-    question: 'How do I contact Cleaning Ninja?',
+    question: 'How do I contact Gleamio Carpet Cleaning?',
     answer:
       'Email contact@cleaningninja.co with your service requirements and suburb.',
   },

@@ -217,7 +217,7 @@ export default function RenewalHomepage() {
           </span>
         </a>
         <div className="rn-navigation">
-          <Link href="/" aria-label="Cleaning Ninja home">
+          <Link href="/" aria-label="Gleamio Carpet Cleaning home">
             <Brand />
           </Link>
           <nav className="rn-desktop-nav" aria-label="Main navigation">
@@ -945,7 +945,7 @@ export default function RenewalHomepage() {
       </main>
       <footer className="rn-footer">
         <div className="rn-footer-top">
-          <Link href="/" aria-label="Cleaning Ninja home">
+          <Link href="/" aria-label="Gleamio Carpet Cleaning home">
             <Brand />
           </Link>
           <a className="rn-footer-email" href="mailto:contact@cleaningninja.co">
@@ -963,7 +963,7 @@ export default function RenewalHomepage() {
           </div>
         </div>
         <div className="rn-footer-bottom">
-          <span>© {new Date().getFullYear()} Cleaning Ninja</span>
+          <span>© {new Date().getFullYear()} Gleamio Carpet Cleaning</span>
           <nav aria-label="Footer navigation">
             <a href="#services">Services</a>
             <Link href="/legal/privacy">Privacy</Link>

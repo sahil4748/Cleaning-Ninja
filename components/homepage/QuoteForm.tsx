@@ -58,7 +58,7 @@ export default function QuoteForm({ context, onChange }: { context: QuoteContext
       const result = await submitLead(parsed.data, attempt.current.key, String(data.get('website') || ''))
       if (result.status === 'accepted') {
         setAccepted(true)
-        setStatus("We've received your request. Your quote request has been sent to Cleaning Ninja. This is not a confirmed booking.")
+        setStatus("We've received your request. Your quote request has been sent to Gleamio Carpet Cleaning. This is not a confirmed booking.")
       } else {
         setStatus(`Your request wasn't sent. Your details remain in the form. Please email ${BUSINESS_CONFIG.primaryEmail} or try again later.`)
       }

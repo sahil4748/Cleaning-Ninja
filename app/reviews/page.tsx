@@ -17,11 +17,11 @@ import { breadcrumbSchema, reviewSchema } from '@/lib/schema'
 import { ReviewsWall } from './ReviewsWall'
 
 export const metadata: Metadata = {
-  title: 'Cleaning Ninja Reviews — Customer Feedback',
+  title: 'Gleamio Carpet Cleaning Reviews — Customer Feedback',
   description:
-    'Read current Cleaning Ninja review samples across Sydney, Melbourne, Brisbane, Perth, Adelaide and the Gold Coast. Filter by city, service or rating.',
+    'Read current Gleamio Carpet Cleaning review samples across Sydney, Melbourne, Brisbane, Perth, Adelaide and the Gold Coast. Filter by city, service or rating.',
   keywords: [
-    'cleaning ninja reviews',
+    'gleamio carpet cleaning reviews',
     'cleaning service reviews australia',
     'house cleaners reviews sydney',
     'bond cleaning reviews brisbane',

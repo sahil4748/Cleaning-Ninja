@@ -14,7 +14,7 @@ for (const direction of ['a', 'b', 'c', 'd']) {
       page.on('request', request => { if (/api\/dev\/h03|\.mp4/.test(request.url())) motionRequests.push(request.url()) })
       await page.setViewportSize({ width, height })
       // Conflicting experiment parameters must still yield an entirely static lab.
-      await page.goto(`/?hero-design=${direction}&hero-motion=masked&ninja-cut=1`)
+      await page.goto(`/?hero-design=${direction}&hero-motion=masked&brand-cut=1`)
       await expect(page.locator('.hero-lab')).toBeVisible()
       await page.evaluate(() => document.fonts.ready)
       await page.locator('.hero-lab img').evaluate((image: HTMLImageElement) => image.decode())
@@ -24,7 +24,7 @@ for (const direction of ['a', 'b', 'c', 'd']) {
       await expect(page.locator('.hero-lab video, .hero-lab .h01-cut-preview, .hero-lab .h02-cut-preview')).toHaveCount(0)
       expect(motionRequests).toEqual([])
       await expect(page.locator('h1')).toHaveText('Bring your space back to calm.')
-      await expect(page.locator('.lab-eyebrow')).toHaveText('CLEANING NINJA')
+      await expect(page.locator('.lab-eyebrow')).toHaveText('GLEAMIO CARPET CLEANING')
       await expect(page.locator('.lab-description')).toHaveText('Cleaning services across major Australian cities, with a simple quote-first process.')
       for (const selector of ['.home-header', '.lab-eyebrow', '.lab-title', '.lab-description', '.lab-quote']) {
         await expect(page.locator(selector)).toBeInViewport({ ratio: 1 })

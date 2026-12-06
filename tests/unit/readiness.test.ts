@@ -75,7 +75,7 @@ test('API rejects invalid payloads and never accepts valid leads without durable
 })
 test('production guards reject unapproved or blocked fixtures and allow an approved fixture', () => {
   // Exercise the real guard sources without depending on or modifying release approval.
-  const fixture = mkdtempSync(join(tmpdir(), 'cleaning-ninja-release-'))
+  const fixture = mkdtempSync(join(tmpdir(), 'gleamio-release-'))
   try {
     mkdirSync(join(fixture, 'scripts'))
     mkdirSync(join(fixture, 'content'))

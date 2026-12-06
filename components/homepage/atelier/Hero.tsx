@@ -77,7 +77,7 @@ export default function Hero({ motion }: { motion: boolean }) {
     <section className="at-hero" aria-labelledby="hero-title">
       <div id="top" className="at-top-marker" />
       <div className="at-masthead" aria-hidden="true">
-        cleaning ninja
+        gleamio carpet cleaning
       </div>
       <div className="at-hero-composition">
         <div className="at-hero-copy">

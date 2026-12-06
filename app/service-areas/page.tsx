@@ -18,7 +18,7 @@ import { breadcrumbSchema } from '@/lib/schema'
 export const metadata: Metadata = {
   title: 'Service Areas — Sydney, Melbourne, Brisbane, Perth, Adelaide, Gold Coast',
   description:
-    'Cleaning Ninja covers six Australian metros: Sydney, Melbourne, Brisbane, Perth, Adelaide and the Gold Coast. Find your suburb and book a local cleaner today.',
+    'Gleamio Carpet Cleaning covers six Australian metros: Sydney, Melbourne, Brisbane, Perth, Adelaide and the Gold Coast. Find your suburb and book a local cleaner today.',
   keywords: [
     'cleaning services australia',
     'cleaners sydney suburbs',

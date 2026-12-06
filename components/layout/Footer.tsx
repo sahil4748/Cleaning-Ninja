@@ -126,7 +126,7 @@ export default function Footer() {
         <div className="border-t border-border-dark py-8">
           <div className="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
             <Caption className="text-cream/55">
-              © {year} Cleaning Ninja. Six cities. All rights reserved.
+              © {year} Gleamio Carpet Cleaning. Six cities. All rights reserved.
             </Caption>
             <ul className="flex flex-wrap gap-4">
               {FOOTER_LEGAL.map((item) => (

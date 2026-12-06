@@ -20,7 +20,7 @@ test('H-04 is poster-first, silent portrait motion with no layout shift and one 
   const video = page.locator('.h04-motion')
   await expect(video).toHaveAttribute('data-ready', 'true')
   expect(await video.evaluate((v: HTMLVideoElement) => ({ width: v.videoWidth, height: v.videoHeight, muted: v.muted, inline: v.playsInline, loop: v.loop, preload: v.preload, fit: getComputedStyle(v).objectFit }))).toEqual({ width: 720, height: 1280, muted: true, inline: true, loop: false, preload: 'none', fit: 'cover' })
-  await expect(page.locator('.ninja-media')).toHaveAttribute('data-cinema', 'calm', { timeout: 12000 })
+  await expect(page.locator('.brand-media')).toHaveAttribute('data-cinema', 'calm', { timeout: 12000 })
   expect(await video.evaluate((v: HTMLVideoElement) => v.paused && v.currentTime >= 4.5)).toBe(true)
   expect(requests.every(url => url.includes(mobile))).toBe(true)
   const timing = await page.evaluate(() => ({

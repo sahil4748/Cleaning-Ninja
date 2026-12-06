@@ -17,7 +17,7 @@ for (const [width, height] of sizes) {
     await expect(page.locator('.home-service-trigger')).toHaveCount(10)
     const headers = await page.locator('.home-header a, .home-header button').evaluateAll(elements => elements.map(element => element.getBoundingClientRect().toJSON()).filter(rect => rect.width))
     for (const rect of headers) { expect(rect.x).toBeGreaterThanOrEqual(0); expect(rect.right).toBeLessThanOrEqual(width); expect(rect.height).toBeGreaterThanOrEqual(44) }
-    for (const id of ['packages','services','ninja-cut','why','how-it-works','proof','coverage','faq','quote']) {
+    for (const id of ['packages','services','brand-cut','why','how-it-works','proof','coverage','faq','quote']) {
       await page.locator(`#${id}`).scrollIntoViewIfNeeded()
       expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
     }
@@ -32,7 +32,7 @@ for (const [width, height] of sizes) {
       await page.screenshot({ path: `test-results/homepage/hero-${width}.png` })
     }
     if ([390,1440].includes(width)) {
-      await page.locator('#ninja-cut').evaluate(element => Promise.all(element.getAnimations({ subtree: true }).map(animation => animation.finished)))
+      await page.locator('#brand-cut').evaluate(element => Promise.all(element.getAnimations({ subtree: true }).map(animation => animation.finished)))
       await page.locator('main img').evaluateAll(images => Promise.all(images.map(image => (image as HTMLImageElement).decode().catch(() => {}))))
       await page.evaluate(() => window.scrollTo({ top: 0, behavior: 'instant' }))
       await expect(page.locator('.home-header')).toHaveAttribute('data-scrolled', 'false')
@@ -56,7 +56,7 @@ test('communication, mobile menu, FAQ and sticky quote support keyboard', async 
   await expect(page.locator('.home-sticky-quote')).toBeHidden()
   const call = page.getByRole('button', { name: 'Call and communication options' })
   await call.focus(); await page.keyboard.press('Enter')
-  await expect(page.getByRole('dialog', { name: 'Talk to Cleaning Ninja' })).toBeVisible()
+  await expect(page.getByRole('dialog', { name: 'Talk to Gleamio Carpet Cleaning' })).toBeVisible()
   await expect(page.getByRole('button', { name: 'Close communication options' })).toBeFocused()
   await page.keyboard.press('Shift+Tab')
   await expect(page.getByRole('dialog').getByRole('link', { name: 'contact@cleaningninja.co' })).toBeFocused()
@@ -179,7 +179,7 @@ test('service index responds to desktop hover and keyboard with a single illustr
   await expect(page.locator('#active-service')).toHaveCount(1)
   await expect(page.locator('#packages img')).toHaveCount(5)
   await expect(page.locator('#services img')).toHaveCount(1)
-  await expect(page.locator('#ninja-cut img')).toHaveCount(0)
+  await expect(page.locator('#brand-cut img')).toHaveCount(0)
   await page.getByRole('button', { name: 'Quote this service' }).click()
   await expect(page.getByLabel('Service', { exact: true })).toHaveValue('regular-home')
 })

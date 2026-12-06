@@ -1,5 +1,5 @@
 import Link from "next/link";
-export function NinjaMark() {
+export function BrandMark() {
   return (
     <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
       <path
@@ -15,13 +15,13 @@ export default function Brand({ light = false }: { light?: boolean }) {
     <Link
       href="/"
       className={`cn-brand${light ? " cn-brand-light" : ""}`}
-      aria-label="Cleaning Ninja home"
+      aria-label="Gleamio Carpet Cleaning home"
     >
-      <NinjaMark />
+      <BrandMark />
       <span>
-        cleaning
+        gleamio
         <span>
-          ninja<span className="cn-brand-dot">.</span>
+          carpet cleaning<span className="cn-brand-dot">.</span>
         </span>
       </span>
     </Link>

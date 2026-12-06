@@ -35,7 +35,7 @@ export default function LegalPage({
         <Link
           className="rn-legal-brand"
           href="/"
-          aria-label="Cleaning Ninja home"
+          aria-label="Gleamio Carpet Cleaning home"
         >
           <Brand />
         </Link>
@@ -65,7 +65,7 @@ export default function LegalPage({
         <Link
           className="rn-legal-brand"
           href="/"
-          aria-label="Cleaning Ninja home"
+          aria-label="Gleamio Carpet Cleaning home"
         >
           <Brand />
         </Link>

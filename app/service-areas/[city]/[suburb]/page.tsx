@@ -35,7 +35,7 @@ export async function generateMetadata({
   const { city, suburb } = found
 
   return {
-    title: `${city.bondTerm} ${suburb} — Cleaning Ninja ${city.city}`,
+    title: `${city.bondTerm} ${suburb} — Gleamio Carpet Cleaning ${city.city}`,
     description: `${city.bondTerm} and house cleaning services in ${suburb}, ${city.city}. Flat-rate pricing from $${REGULAR_CLEAN_MATRIX[0].prices[city.slug]}.`,
     keywords: [
       `${city.bondTerm.toLowerCase()} ${suburb.toLowerCase()}`,
@@ -58,12 +58,12 @@ export default async function SuburbPage({
   if (!found) notFound()
   const { city, suburb } = found
 
-  // Deterministic cleaner picking by suburb hash (so each suburb has a stable named Ninja).
+  // Deterministic cleaner picking by suburb hash (so each suburb has a stable named cleaner).
   const cityTeam = TEAM.filter(
     (t) => t.city === city.city || t.cityCovered.some((s) => suburb.includes(s)),
   )
   const teamRoster = cityTeam.length > 0 ? cityTeam : TEAM.filter((t) => t.city === city.city || t.cityCovered.includes('Nationwide oversight'))
-  const namedNinja =
+  const namedCleaner =
     teamRoster[suburb.length % Math.max(teamRoster.length, 1)] ?? TEAM[0]
 
   const cityReviews = REVIEWS.filter((r) => r.city === city.city).slice(0, 2)
@@ -136,7 +136,7 @@ export default async function SuburbPage({
                 variant="display-l"
                 className="mt-4 mb-6 tracking-tight text-charcoal leading-none !text-[40px] sm:!text-[52px] lg:!text-[60px]"
               >
-                Cleaning Ninja {suburb}.
+                Gleamio Carpet Cleaning {suburb}.
               </Heading>
               <Body
                 variant="body-l"
@@ -286,19 +286,19 @@ export default async function SuburbPage({
                 </Button>
               </div>
 
-              {namedNinja ? (
+              {namedCleaner ? (
                 <div className="border border-border bg-cream rounded-[4px] p-6">
                   <Caption className="font-body text-charcoal/75 uppercase tracking-widest mb-2">
-                    Your {suburb} Ninja
+                    Your {suburb} cleaner
                   </Caption>
                   <h3 className="font-display font-semibold text-[20px] text-charcoal tracking-tight">
-                    {namedNinja.name}
+                    {namedCleaner.name}
                   </h3>
                   <p className="font-body text-[13px] text-charcoal/75 mt-1">
-                    {namedNinja.role} · {namedNinja.yearsWithUs} years
+                    {namedCleaner.role} · {namedCleaner.yearsWithUs} years
                   </p>
                   <blockquote className="mt-4 font-display italic text-[14px] text-charcoal/80 leading-snug border-l-2 border-olive pl-3">
-                    "{namedNinja.quote}"
+                    "{namedCleaner.quote}"
                   </blockquote>
                   <Link
                     href="/team"
@@ -397,7 +397,7 @@ export default async function SuburbPage({
                   <span className="text-olive-soft italic">priced upfront.</span>
                 </Heading>
                 <Body variant="body-l" className="text-cream/70 max-w-2xl">
-                  Pick a date, pick a Ninja, done. No call-back queue, no quote
+                  Pick a date, pick a cleaner, done. No call-back queue, no quote
                   runaround.
                 </Body>
                 <div className="pt-4">

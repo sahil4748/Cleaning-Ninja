@@ -28,7 +28,7 @@ export default function BecomeCleaner() {
                 />
                 <Image
                   src="https://images.pexels.com/photos/4098188/pexels-photo-4098188.jpeg"
-                  alt="A Cleaning Ninja team member preparing equipment for a job"
+                  alt="A Gleamio Carpet Cleaning team member preparing equipment for a job"
                   fill
                   loading="lazy"
                   sizes="(max-width: 1024px) 100vw, 40vw"
@@ -59,7 +59,7 @@ export default function BecomeCleaner() {
                   <span className="text-olive">
                     <CountUp prefix="$" to={32} suffix="+" duration={1200} />/hr
                   </span>{' '}
-                  <SplitText delay={0.3}>at Cleaning Ninja.</SplitText>
+                  <SplitText delay={0.3}>at Gleamio Carpet Cleaning.</SplitText>
                 </Heading>
 
                 <Body variant="body-l" className="text-charcoal/80 max-w-[58ch]">

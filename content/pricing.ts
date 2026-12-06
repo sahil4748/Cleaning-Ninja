@@ -1,5 +1,5 @@
 /**
- * Cleaning Ninja — transparent flat-rate pricing.
+ * Gleamio Carpet Cleaning — transparent flat-rate pricing.
  *
  * The competitive differentiator. Maid2Match-style on-page matrix.
  * Prices in AUD, GST included. Melbourne is 15% cheaper than Sydney; Adelaide is 20% cheaper.

@@ -32,7 +32,7 @@ export async function generateMetadata({
   return {
     title: entry.title,
     description: entry.dek,
-    keywords: [entry.category.toLowerCase(), 'cleaning ninja', 'cleaning advice'],
+    keywords: [entry.category.toLowerCase(), 'gleamio carpet cleaning', 'cleaning advice'],
     alternates: { canonical: `/journal/${entry.slug}` },
     openGraph: {
       title: entry.title,
@@ -174,7 +174,7 @@ export default async function JournalEntryPage({
             <ul className="list-disc pl-6 space-y-2">
               <li>The current AU market data on this topic, sourced from public datasets</li>
               <li>A clear, plain-English explainer free of marketing jargon</li>
-              <li>What Cleaning Ninja's own internal numbers show</li>
+              <li>What Gleamio Carpet Cleaning's own internal numbers show</li>
               <li>The specific decisions you can make on the back of it</li>
             </ul>
 

@@ -136,7 +136,7 @@ export default function QuoteForm({ selection, onReset, resetKey, onBusyChange }
       const result = await submitLead(parsed.data, attempt.current.key, String(data.get('website') || ''))
       if (result.status === 'accepted') {
         setAccepted(true)
-        setStatus("We've received your quote request. Cleaning Ninja will contact you about your enquiry. This is not a confirmed booking.")
+        setStatus("We've received your quote request. Gleamio Carpet Cleaning will contact you about your enquiry. This is not a confirmed booking.")
       } else {
         setStatus(`Your request has not been sent. Your details remain in the form. Try again or email ${BUSINESS_CONFIG.primaryEmail}.`)
       }
@@ -187,7 +187,7 @@ export default function QuoteForm({ selection, onReset, resetKey, onBusyChange }
         {accepted && <button className="cp-send-another" type="button" onClick={startAnother}>Send another request</button>}
       </div>
       <p className="cp-form-note">By submitting, you agree to be contacted about your enquiry. <a href="/legal/privacy">Privacy policy</a>. You can also <a href={`mailto:${BUSINESS_CONFIG.primaryEmail}`}>email us</a>.</p>
-      <noscript><p className="cp-form-note">To request a quote without JavaScript, <a href={`mailto:${BUSINESS_CONFIG.primaryEmail}`}>email Cleaning Ninja</a> with your name, phone number, suburb and cleaning requirements.</p></noscript>
+      <noscript><p className="cp-form-note">To request a quote without JavaScript, <a href={`mailto:${BUSINESS_CONFIG.primaryEmail}`}>email Gleamio Carpet Cleaning</a> with your name, phone number, suburb and cleaning requirements.</p></noscript>
       {status && <div ref={statusRef} className="cp-form-status" tabIndex={-1} role={accepted ? 'status' : 'alert'}>{status}</div>}
     </form>
   )

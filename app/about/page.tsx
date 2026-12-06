@@ -16,11 +16,11 @@ import { JsonLd } from '@/components/seo/JsonLd'
 import { breadcrumbSchema } from '@/lib/schema'
 
 export const metadata: Metadata = {
-  title: 'About Cleaning Ninja — Named Cleaners, Six Cities, One Standard',
+  title: 'About Gleamio Carpet Cleaning — Named Cleaners, Six Cities, One Standard',
   description:
-    'Cleaning Ninja is a residential and specialty cleaning service across six Australian cities, with flat-rate pricing and simple online booking.',
+    'Gleamio Carpet Cleaning is a residential and specialty cleaning service across six Australian cities, with flat-rate pricing and simple online booking.',
   keywords: [
-    'about cleaning ninja',
+    'about gleamio carpet cleaning',
     'australian cleaning company',
     'national cleaning service',
     'ndis cleaning provider',
@@ -43,7 +43,7 @@ const PILLARS = [
   {
     icon: MapPin,
     title: 'Locally embedded',
-    body: 'Every Ninja lives in the city they service. No depots, no convoys, no 90-minute travel charges. Local teams, local accountability.',
+    body: 'Every cleaner lives in the city they service. No depots, no convoys, no 90-minute travel charges. Local teams, local accountability.',
   },
   {
     icon: FileCheck,
@@ -103,11 +103,11 @@ export default function AboutPage() {
                 className="text-charcoal/75 !text-[17px] sm:!text-[19px] leading-relaxed"
                 measure
               >
-                Cleaning Ninja was founded on the idea that residential cleaning
+                Gleamio Carpet Cleaning was founded on the idea that residential cleaning
                 in Australia should not feel like a guessing game. You shouldn't
                 need to ring three companies for three different quotes, get a
                 fourth on arrival, or never know who's actually showing up at
-                your door. We named every Ninja. We published every price. We
+                your door. We named every cleaner. We published every price. We
                 operate in six cities and we send the same standard to all of them.
               </Body>
             </div>
@@ -135,7 +135,7 @@ export default function AboutPage() {
             </div>
             <div className="lg:col-span-7 space-y-6">
               <Body variant="body-l" className="text-charcoal/75" measure>
-                Cleaning Ninja is built around a simple service idea: customers
+                Gleamio Carpet Cleaning is built around a simple service idea: customers
                 should know what they are booking, what it costs, and which
                 cleaning service is being provided before anyone arrives.
               </Body>
@@ -243,7 +243,7 @@ export default function AboutPage() {
               >
                 <Image
                   src={src}
-                  alt="Cleaning Ninja team at work"
+                  alt="Gleamio Carpet Cleaning team at work"
                   fill
                   sizes="(max-width: 768px) 50vw, 25vw"
                   className="object-cover"
@@ -276,7 +276,7 @@ export default function AboutPage() {
                   className="tracking-tight leading-none text-cream !text-[32px] sm:!text-[44px] lg:!text-[52px]"
                 >
                   Eight cities. Eight leads.
-                  <span className="text-olive-soft italic"> Hundreds of Ninjas.</span>
+                  <span className="text-olive-soft italic"> Hundreds of cleaners.</span>
                 </Heading>
                 <Body variant="body-l" className="text-cream/70 max-w-2xl">
                   Browse our named cleaner roster, then book the one in your suburb.
@@ -286,7 +286,7 @@ export default function AboutPage() {
                     Meet the team
                   </Button>
                   <Button as={Link} href="/book" variant="secondary-dark" size="lg">
-                    Book a Ninja
+                    Book a cleaner
                   </Button>
                 </div>
               </Stack>

@@ -1,6 +1,6 @@
 /** PLACEHOLDER: Articles and authors. Visual preview only; prohibited as verified business truth. Production release is blocked. */
 /**
- * Cleaning Ninja — journal articles.
+ * Gleamio Carpet Cleaning — journal articles.
  *
  * Six launch articles targeting the highest-volume informational queries in
  * the AU cleaning space. Each article is structured as headline + dek +

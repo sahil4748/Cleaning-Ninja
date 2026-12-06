@@ -98,7 +98,7 @@ export default function Header() {
             </button>
           </div>
           <h2 id="menu-title" className="cn-visually-hidden">
-            Explore Cleaning Ninja
+            Explore Gleamio Carpet Cleaning
           </h2>
           <nav aria-label="Mobile navigation">
             {links.map(([name, href]) => (

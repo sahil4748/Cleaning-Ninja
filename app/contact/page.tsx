@@ -17,8 +17,8 @@ import { breadcrumbSchema } from '@/lib/schema'
 import { ContactForm } from './ContactForm'
 
 export const metadata: Metadata = {
-  title: 'Contact Cleaning Ninja — Phone, Email, City Offices',
-  description: `Speak to the Cleaning Ninja team. Email ${BUSINESS.email}.`,
+  title: 'Contact Gleamio Carpet Cleaning — Phone, Email, City Offices',
+  description: `Speak to the Gleamio Carpet Cleaning team. Email ${BUSINESS.email}.`,
   alternates: { canonical: '/contact' },
 }
 
@@ -115,7 +115,7 @@ export default function ContactPage() {
                 label: 'Business',
                 value: BUSINESS.name,
                 href: `mailto:${BUSINESS.email}`,
-                note: 'Cleaning Ninja',
+                note: 'Gleamio Carpet Cleaning',
               },
               {
                 icon: Clock,

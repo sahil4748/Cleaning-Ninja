@@ -41,7 +41,7 @@ for (const [width, height] of [[1366,768],[1440,900],[1920,1080]]) test(`poster 
   if (width === 1440) await page.screenshot({ path: `${evidence}/desktop-initial.png` })
   release()
   await expect(page.locator('video')).toHaveAttribute('data-ready', 'true')
-  await expect(page.locator('.home-hero .ninja-media')).toHaveAttribute('data-cinema', 'calm', { timeout: 12000 })
+  await expect(page.locator('.home-hero .brand-media')).toHaveAttribute('data-cinema', 'calm', { timeout: 12000 })
   expect(await page.locator('video').evaluate((video: HTMLVideoElement) => video.paused && video.currentTime >= 4.6 && video.currentTime <= 5)).toBe(true)
   const metrics = await page.evaluate(() => ({
     ...(window as unknown as { cinemaMetrics: Metrics }).cinemaMetrics,
@@ -110,7 +110,7 @@ for (const [width,height] of [[320,568],[375,812],[390,844],[440,956],[768,1024]
     expect(requests).toEqual([])
     if (width < 768) await expect(page.locator('.h04-motion')).toHaveAttribute('data-ready', 'true')
     else await expect(page.locator('video')).toHaveCount(0)
-    const transform = await page.locator('.ninja-resolved').evaluate(element => getComputedStyle(element).transform)
+    const transform = await page.locator('.brand-resolved').evaluate(element => getComputedStyle(element).transform)
     expect(transform).toBe('none')
     if (width === 390) await page.screenshot({ path: `${evidence}/mobile-390.png` })
     if ([320,440].includes(width)) await page.screenshot({ path: `${local}/mobile-${width}.png` })
@@ -129,14 +129,14 @@ test('offscreen pause and signature Cut resolve once', async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 })
   await page.goto('/')
   await expect(page.locator('video')).toHaveAttribute('data-ready', 'true')
-  await page.locator('#ninja-cut').scrollIntoViewIfNeeded()
+  await page.locator('#brand-cut').scrollIntoViewIfNeeded()
   await expect.poll(() => page.locator('video').evaluate((video: HTMLVideoElement) => video.paused)).toBe(true)
-  await expect(page.locator('#ninja-cut')).toHaveAttribute('data-cut-state', 'running')
-  await page.locator('#ninja-cut').evaluate(element => Promise.all(element.getAnimations({ subtree: true }).map(animation => animation.finished)))
-  await page.locator('#ninja-cut').screenshot({ path: `${evidence}/signature.png` })
+  await expect(page.locator('#brand-cut')).toHaveAttribute('data-cut-state', 'running')
+  await page.locator('#brand-cut').evaluate(element => Promise.all(element.getAnimations({ subtree: true }).map(animation => animation.finished)))
+  await page.locator('#brand-cut').screenshot({ path: `${evidence}/signature.png` })
   const clip = await page.locator('.home-cut-noise').evaluate(element => getComputedStyle(element).clipPath)
   await page.locator('#quote').scrollIntoViewIfNeeded()
-  await page.locator('#ninja-cut').scrollIntoViewIfNeeded()
+  await page.locator('#brand-cut').scrollIntoViewIfNeeded()
   expect(await page.locator('.home-cut-noise').evaluate(element => getComputedStyle(element).clipPath)).toBe(clip)
 })
 
@@ -166,7 +166,7 @@ test('late JavaScript leaves a complete interactive anchor before enhancement', 
 test('unintercepted autoplay keeps initial content as LCP', async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 })
   await page.goto('/')
-  await expect(page.locator('.home-hero .ninja-media')).toHaveAttribute('data-cinema', 'calm', { timeout: 12000 })
+  await expect(page.locator('.home-hero .brand-media')).toHaveAttribute('data-cinema', 'calm', { timeout: 12000 })
   const result = await page.evaluate(() => ({
     ...(window as unknown as { cinemaMetrics: Metrics }).cinemaMetrics,
     load: (performance.getEntriesByType('navigation')[0] as PerformanceNavigationTiming).loadEventEnd,

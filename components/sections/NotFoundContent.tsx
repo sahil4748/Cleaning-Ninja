@@ -87,7 +87,7 @@ export default function NotFoundContent() {
                   404
                 </span>
                 <Heading as="h1" variant="display-xl" className="!text-[36px] sm:!text-[48px] lg:!text-[56px] leading-[1.05] tracking-[-0.03em] -mt-10">
-                  This page went <span className="text-olive">ninja-vanish.</span>
+                  This page has <span className="text-olive">vanished.</span>
                 </Heading>
               </div>
 
@@ -151,7 +151,7 @@ export default function NotFoundContent() {
               
               {/* Background HUD decorations */}
               <div className="absolute top-4 left-4 font-mono text-[9px] text-charcoal/30 tracking-wider">
-                NINJA_CLEAN_ENGINE_v2.6
+                GLEAMIO_CLEAN_ENGINE_v2.6
               </div>
               <div className="absolute bottom-4 right-4 font-mono text-[9px] text-charcoal/30 tracking-wider flex items-center gap-1.5">
                 <span className="inline-block h-1.5 w-1.5 rounded-full bg-olive-soft" />

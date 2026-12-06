@@ -36,7 +36,7 @@ export default function Footer() {
         </div>
       </div>
       <div className="cn-footer-bottom">
-        <span>© {new Date().getFullYear()} Cleaning Ninja</span>
+        <span>© {new Date().getFullYear()} Gleamio Carpet Cleaning</span>
         <div>
           <a href="/legal/privacy">Privacy policy</a>
           <a href="/legal/terms">Terms & offer conditions</a>

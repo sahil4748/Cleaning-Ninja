@@ -2,7 +2,7 @@
 import type { CSSProperties } from 'react'
 
 /**
- * Cleaning Ninja logo (outlined SVGs in /public/branding), used unmodified.
+ * Gleamio Carpet Cleaning logo (outlined SVGs in /public/branding), used unmodified.
  * - tone="light": for white, beige and light surfaces.
  * - tone="dark": for dark, photographic, teal and overlay surfaces.
  * - tone="auto": renders both; the caller's CSS shows one by ancestor state, so the
@@ -31,7 +31,7 @@ export function Logo({
   return (
     <span
       role="img"
-      aria-label="Cleaning Ninja"
+      aria-label="Gleamio Carpet Cleaning"
       className={`cn-logo${compact ? ' cn-logo--compact' : ''} ${className}`.trim()}
       style={style}
     >

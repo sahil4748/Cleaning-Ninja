@@ -15,7 +15,7 @@ for (const [width, height] of [[1366, 768], [1440, 900], [1728, 1000], [1920, 10
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(width)
     const title = await page.locator('.home-hero h1').boundingBox()
     expect(title!.x + title!.width).toBeLessThan(width * .363)
-    expect(await page.locator('.home-hero .ninja-resolved').evaluate(element => getComputedStyle(element).animationName)).toBe('none')
+    expect(await page.locator('.home-hero .brand-resolved').evaluate(element => getComputedStyle(element).animationName)).toBe('none')
     await page.screenshot({ path: `test-results/h01-regression-hero-${width}.png` })
   })
 }
@@ -51,7 +51,7 @@ for (const mode of ['raw', 'retimed']) {
   test(`archived H-03 ${mode} query cannot activate or serve video`, async ({ page, request }) => {
     const videos: string[] = []
     page.on('request', event => { if (event.url().includes('.mp4')) videos.push(event.url()) })
-    await page.goto(`/?hero-motion=${mode}&ninja-cut=1`)
+    await page.goto(`/?hero-motion=${mode}&brand-cut=1`)
     const image = page.locator('.home-hero img')
     await image.evaluate((element: HTMLImageElement) => element.decode())
     await expect(page.locator('.home-hero video')).toHaveCount(0)

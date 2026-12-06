@@ -39,7 +39,7 @@ export default function Header() {
         <div className="flex items-center justify-start">
           <Link
             href="/"
-            aria-label="Cleaning Ninja — home"
+            aria-label="Gleamio Carpet Cleaning — home"
             data-magnetic
             className="group inline-flex items-center gap-2.5"
           >

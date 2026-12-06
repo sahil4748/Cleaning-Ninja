@@ -49,6 +49,6 @@ test('unchanged retry keeps its key and accepted receipt disables duplicate subm
   await expect(page.getByRole('button', { name: 'Request received' })).toBeDisabled()
   expect(keys[0]).toBeTruthy()
   expect(keys[1]).toBe(keys[0])
-  await expect(page.getByRole('form').getByRole('status')).toContainText('Your quote request has been sent to Cleaning Ninja.')
+  await expect(page.getByRole('form').getByRole('status')).toContainText('Your quote request has been sent to Gleamio Carpet Cleaning.')
   await expect(page.getByRole('form').getByRole('status')).toContainText('not a confirmed booking')
 })

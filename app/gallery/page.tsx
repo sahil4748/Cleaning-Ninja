@@ -13,14 +13,14 @@ import { breadcrumbSchema } from '@/lib/schema'
 import { GalleryGrid } from './GalleryGrid'
 
 export const metadata: Metadata = {
-  title: 'Cleaning Ninja Before & After Gallery — Real Jobs, Real Results',
+  title: 'Gleamio Carpet Cleaning Before & After Gallery — Real Jobs, Real Results',
   description:
     'Browse 20+ before-and-after pairs across end-of-lease, carpet, upholstery, tile and leather work. Filter by service or suburb. Same room, same camera — only the work changed.',
   keywords: [
     'cleaning before and after',
     'carpet cleaning results',
     'bond cleaning gallery',
-    'cleaning ninja portfolio',
+    'gleamio carpet cleaning portfolio',
   ],
   alternates: { canonical: '/gallery' },
 }

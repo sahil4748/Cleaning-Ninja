@@ -1,6 +1,6 @@
 /** PLACEHOLDER: Staff identities, biographies and stock portraits. Visual preview only; prohibited as verified business truth. Production release is blocked. */
 /**
- * Cleaning Ninja — named cleaner roster.
+ * Gleamio Carpet Cleaning — named cleaner roster.
  *
  * The Calibre trust trick: every cleaner has a name, a face, a suburb, and
  * years of service. Trust through humans, not stock photos. Real photos

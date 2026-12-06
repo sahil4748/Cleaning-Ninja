@@ -138,7 +138,7 @@ export default function QuotePanel({
 
   const emailBody = review
     ? [
-        "Hello Cleaning Ninja, I would like a quote.",
+        "Hello Gleamio Carpet Cleaning, I would like a quote.",
         "",
         `Service: ${reviewedServiceName}`,
         review.packageName ? `Selected package: ${review.packageName}` : "",

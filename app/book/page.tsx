@@ -9,7 +9,7 @@ import { breadcrumbSchema } from '@/lib/schema'
 import { BookingFlow } from './BookingFlow'
 
 export const metadata: Metadata = {
-  title: 'Book a Cleaning Ninja — 90-Second Booking, Flat-Rate Price',
+  title: 'Book Gleamio Carpet Cleaning — 90-Second Booking, Flat-Rate Price',
   description:
     'Request a flat-rate cleaning service in 90 seconds. Pick the service, date, city, property size and preferred cleaner.',
   alternates: { canonical: '/book' },

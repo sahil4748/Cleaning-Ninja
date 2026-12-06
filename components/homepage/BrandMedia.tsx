@@ -3,7 +3,7 @@ import { MEDIA, heroMedia } from '@/content/media'
 import { getImageProps } from 'next/image'
 
 /** H-03 is opt-in development media; H-01/H-02 remain the production base. */
-export default function NinjaMedia({ hero = false }: { hero?: boolean }) {
+export default function BrandMedia({ hero = false }: { hero?: boolean }) {
   const media = useRef<HTMLDivElement>(null)
   useEffect(() => {
     if (!hero || process.env.NODE_ENV !== 'development' || !media.current) return
@@ -11,7 +11,7 @@ export default function NinjaMedia({ hero = false }: { hero?: boolean }) {
     const params = new URLSearchParams(window.location.search)
     const variant = params.get('hero-motion')
     const comparing = variant === 'masked' || variant === 'masked-retimed'
-    root.dataset.cutPreview = String(!comparing && params.get('ninja-cut') === '1')
+    root.dataset.cutPreview = String(!comparing && params.get('brand-cut') === '1')
     if (!comparing) return
     const desktopMotion = window.matchMedia('(min-width: 1200px) and (prefers-reduced-motion: no-preference)')
     const poster = root.querySelector('img')!
@@ -50,7 +50,7 @@ export default function NinjaMedia({ hero = false }: { hero?: boolean }) {
       }, { once: true })
       video.addEventListener('error', () => { if (video) delete video.dataset.ready })
       video.src = `/api/dev/h03?variant=${variant === 'masked-retimed' ? 'retimed' : 'raw'}`
-      root.insertBefore(video, root.querySelector('.ninja-shade'))
+      root.insertBefore(video, root.querySelector('.brand-shade'))
       root.dataset.motion = variant!
       // Rejection leaves H-01 visible; do not bypass browser autoplay policy.
       void video.play().catch(() => { if (video) delete video.dataset.ready })
@@ -81,15 +81,15 @@ export default function NinjaMedia({ hero = false }: { hero?: boolean }) {
   const common = { alt: '', sizes: '100vw', loading: hero ? 'eager' as const : 'lazy' as const, fetchPriority: hero ? 'high' as const : 'auto' as const }
   const { props: desktop } = getImageProps({ ...common, src: hero ? heroMedia('desktop').poster : MEDIA.images.interior, width: hero ? 5504 : 1920, height: hero ? 3072 : 1264 })
   const { props: mobile } = getImageProps({ ...common, src: hero ? heroMedia('mobile').poster : MEDIA.images.mobileInterior, width: hero ? 3072 : 1000, height: hero ? 5504 : 648 })
-  return <div ref={media} className="ninja-media" aria-hidden="true" data-media-slots="H-01 H-02 H-03 H-04">
-    <picture className="ninja-resolved"><source media="(min-width: 768px)" srcSet={desktop.srcSet} sizes="100vw" />
+  return <div ref={media} className="brand-media" aria-hidden="true" data-media-slots="H-01 H-02 H-03 H-04">
+    <picture className="brand-resolved"><source media="(min-width: 768px)" srcSet={desktop.srcSet} sizes="100vw" />
       {/* getImageProps supplies responsive optimisation without loading both compositions. */}
       <img {...mobile} alt="" />
     </picture>
-    {!hero && <div className="ninja-unresolved"><picture><source media="(min-width: 768px)" srcSet={desktop.srcSet} sizes="100vw" />
+    {!hero && <div className="brand-unresolved"><picture><source media="(min-width: 768px)" srcSet={desktop.srcSet} sizes="100vw" />
       <img {...mobile} alt="" />
     </picture></div>}
-    <div className="ninja-shade" />
+    <div className="brand-shade" />
     {hero && process.env.NODE_ENV === 'development' && <div className="h01-cut-preview" data-preview="static architectural boundary" />}
     {hero && process.env.NODE_ENV === 'development' && <div className="h02-cut-preview" data-preview="static portrait architectural boundary" />}
   </div>

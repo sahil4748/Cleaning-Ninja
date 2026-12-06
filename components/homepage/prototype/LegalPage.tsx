@@ -37,10 +37,10 @@ export default function LegalPage({
         <Link
           className="at-legal-brand"
           href="/"
-          aria-label="Cleaning Ninja home"
+          aria-label="Gleamio Carpet Cleaning home"
         >
           <Mark />
-          <span>cleaning ninja</span>
+          <span>gleamio carpet cleaning</span>
         </Link>
         <Link className="at-legal-back" href="/">
           Back to home <Arrow />
@@ -54,7 +54,7 @@ export default function LegalPage({
       </header>
       <main id="at-legal-content" className="at-legal-main">
         <div className="at-legal-intro">
-          <p className="at-legal-eyebrow">Cleaning Ninja · 29 September 2026</p>
+          <p className="at-legal-eyebrow">Gleamio Carpet Cleaning · 29 September 2026</p>
           <h1>{title}</h1>
           <p className="at-legal-description">{intro}</p>
         </div>
@@ -72,10 +72,10 @@ export default function LegalPage({
         <Link
           className="at-legal-brand"
           href="/"
-          aria-label="Cleaning Ninja home"
+          aria-label="Gleamio Carpet Cleaning home"
         >
           <Mark />
-          <span>cleaning ninja</span>
+          <span>gleamio carpet cleaning</span>
         </Link>
         <a href="mailto:contact@cleaningninja.co">contact@cleaningninja.co</a>
         <Link href="/">

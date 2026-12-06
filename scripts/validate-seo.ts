@@ -4,7 +4,7 @@ import { readdirSync, readFileSync, statSync } from 'node:fs'
 import { join, relative } from 'node:path'
 
 /**
- * Cleaning Ninja — SEO & Schema Validation Runner
+ * Gleamio Carpet Cleaning — SEO & Schema Validation Runner
  *
  * Programmatically audits page configurations in app/ to verify:
  * - Meta tags, titles, descriptions, canonical links, and Open Graph configs.
@@ -200,7 +200,7 @@ const dim = (s: string) => c('2', s)
 
 function runAudit() {
   console.log()
-  console.log(bold('🧹 Cleaning Ninja — SEO & Schema Validation Runner 🥷'))
+  console.log(bold('🧹 Gleamio Carpet Cleaning — SEO & Schema Validation Runner 🥷'))
   console.log(dim('Programmatically auditing Next.js page metadata and structured schemas...'))
   console.log()
 

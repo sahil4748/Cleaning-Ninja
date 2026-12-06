@@ -32,10 +32,10 @@ export default function Header({
         <a
           className="at-small-brand"
           href="#top"
-          aria-label="Cleaning Ninja home"
+          aria-label="Gleamio Carpet Cleaning home"
         >
           <Mark />
-          <span>cleaning ninja</span>
+          <span>gleamio carpet cleaning</span>
         </a>
         <nav aria-label="Main navigation">
           {links.map(([title, href]) => (
@@ -85,7 +85,7 @@ export default function Header({
             onClick={() => menu.current?.close()}
           >
             <Mark />
-            cleaning ninja
+            gleamio carpet cleaning
           </a>
           <button
             aria-label="Close menu"

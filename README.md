@@ -1,6 +1,6 @@
-# 🥷 Cleaning Ninja - Premium Cleaning Services Website
+# Gleamio Carpet Cleaning - Premium Cleaning Services Website
 
-A premium Next.js 14 website for Cleaning Ninja Australia - professional cleaning services with a royal, luxury design.
+A premium Next.js 14 website for Gleamio Carpet Cleaning - professional cleaning services with a royal, luxury design.
 
 ## 🚀 Features
 
@@ -59,7 +59,7 @@ git init
 git add .
 
 # Commit
-git commit -m "Initial commit - Cleaning Ninja website"
+git commit -m "Initial commit - Gleamio Carpet Cleaning website"
 
 # Add your GitHub repository
 git remote add origin YOUR_GITHUB_REPO_URL
@@ -205,7 +205,7 @@ For questions or issues:
 
 ## 📝 License
 
-Copyright © 2025 Cleaning Ninja Australia. All Rights Reserved.
+Copyright © 2025 Gleamio Carpet Cleaning. All Rights Reserved.
 
 ---
 

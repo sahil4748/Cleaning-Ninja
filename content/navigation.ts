@@ -3,7 +3,7 @@ import { COMMUNICATION } from './features'
 import { BUSINESS_TRUTH } from './business-truth'
 
 /**
- * Cleaning Ninja — site navigation.
+ * Gleamio Carpet Cleaning — site navigation.
  *
  * Primary nav, footer columns, and CTA bar shared across the site.
  */

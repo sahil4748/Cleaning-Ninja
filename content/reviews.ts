@@ -1,6 +1,6 @@
 /** PLACEHOLDER: Review and aggregate ratings. Visual preview only; prohibited as verified business truth. Production release is blocked. */
 /**
- * Cleaning Ninja — reviews.
+ * Gleamio Carpet Cleaning — reviews.
  *
  * Real-feeling dummy data structured exactly as the Google Business Profile
  * API returns it. Real GBP integration deferred per scope.

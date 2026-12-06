@@ -17,7 +17,7 @@ import { breadcrumbSchema } from '@/lib/schema'
 import { ApplicationForm } from './ApplicationForm'
 
 export const metadata: Metadata = {
-  title: 'Become a Cleaning Ninja — Cleaner Jobs Australia',
+  title: 'Careers at Gleamio Carpet Cleaning — Cleaner Jobs Australia',
   description:
     "We're hiring cleaners across Sydney, Melbourne, Brisbane, Perth, Adelaide and the Gold Coast. Submit your city, experience and preferred work type.",
   keywords: [
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     'cleaning jobs sydney',
     'cleaning jobs melbourne',
     'professional cleaner career',
-    'cleaning ninja careers',
+    'gleamio carpet cleaning careers',
   ],
   alternates: { canonical: '/careers' },
 }
@@ -44,7 +44,7 @@ const PILLARS = [
   {
     icon: GraduationCap,
     title: 'Practical onboarding',
-    body: 'New team members are shown the Cleaning Ninja process before taking customer bookings.',
+    body: 'New team members are shown the Gleamio Carpet Cleaning process before taking customer bookings.',
   },
   {
     icon: Users,
@@ -93,7 +93,7 @@ export default function CareersPage() {
                   </span>
                 </div>
                 <Eyebrow tone="champagne" withRule>
-                  Become a Ninja
+                  Join the team
                 </Eyebrow>
                 <Heading
                   as="h1"
@@ -118,7 +118,7 @@ export default function CareersPage() {
                 <div className="relative aspect-[4/5] w-full overflow-hidden bg-charcoal border border-border-dark shadow-xl rounded-[4px]">
                   <Image
                     src="https://images.pexels.com/photos/4239035/pexels-photo-4239035.jpeg"
-                    alt="Cleaning Ninja team member at work"
+                    alt="Gleamio Carpet Cleaning team member at work"
                     fill
                     priority
                     sizes="(max-width: 1024px) 100vw, 45vw"
@@ -184,7 +184,7 @@ export default function CareersPage() {
                 variant="h2"
                 className="mt-4 tracking-tight text-charcoal"
               >
-                What current Ninjas <span className="text-olive italic">say about the work.</span>
+                What current cleaners <span className="text-olive italic">say about the work.</span>
               </Heading>
             </div>
           </FadeUp>

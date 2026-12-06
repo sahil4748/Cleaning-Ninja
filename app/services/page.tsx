@@ -16,7 +16,7 @@ const serif = Instrument_Serif({
   variable: "--restoration-serif",
   display: "swap",
 });
-const title = "The Art of Restoration — Our Services | Cleaning Ninja";
+const title = "The Art of Restoration — Our Services | Gleamio Carpet Cleaning";
 const description =
   "Explore eleven cleaning services for the spaces and things you care about. Carpet, upholstery, rugs, leather, tile and more, with a free personalised quote.";
 export const metadata: Metadata = {

@@ -722,9 +722,9 @@ function CleanerStep({
 }) {
   return (
     <div>
-      <Eyebrow tone="champagne">Step 5 · Your Ninja</Eyebrow>
+      <Eyebrow tone="champagne">Step 5 · Your cleaner</Eyebrow>
       <h2 className="font-display font-semibold text-[28px] sm:text-[34px] text-charcoal tracking-tight mt-3 mb-2 leading-tight">
-        Pick a Ninja.
+        Pick a cleaner.
       </h2>
       <p className="font-body text-[16px] text-charcoal/75 mb-8 leading-relaxed">
         Or let us auto-assign the best fit for your suburb and job — we send a senior cleaner with the matching specialty.

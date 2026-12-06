@@ -9,7 +9,7 @@ import { Menu, MessageCircle, X, ArrowUpRight } from 'lucide-react'
 const links = [['Services', '#services'], ['Packages', '#packages'], ['How It Works', '#how-it-works'], ['Service Areas', '#coverage'], ['FAQ', '#faq']]
 
 export function Brand() {
-  return <Link href="/" className="home-brand" aria-label="Cleaning Ninja home">
+  return <Link href="/" className="home-brand" aria-label="Gleamio Carpet Cleaning home">
     <Logo tone="light" height={44} />
   </Link>
 }
@@ -47,15 +47,15 @@ export default function HomeHeader() {
     <dialog onKeyDown={trapDialogFocus} ref={call} className="home-dialog home-call-sheet" aria-labelledby="call-title" onClick={event => { if (event.target === event.currentTarget) call.current?.close() }}>
       <div className="home-dialog-inner">
         <button autoFocus className="home-icon-button home-dialog-close" aria-label="Close communication options" onClick={() => call.current?.close()}><X /></button>
-        <p className="home-eyebrow">LET’S TALK</p><h2 id="call-title">Talk to Cleaning Ninja</h2>
-        <p>{COMMUNICATION.phone.href ? <a href={COMMUNICATION.phone.href}>Call Cleaning Ninja</a> : 'Tell us what you need through our quote form or email us directly.'}</p>
+        <p className="home-eyebrow">LET’S TALK</p><h2 id="call-title">Talk to Gleamio Carpet Cleaning</h2>
+        <p>{COMMUNICATION.phone.href ? <a href={COMMUNICATION.phone.href}>Call Gleamio Carpet Cleaning</a> : 'Tell us what you need through our quote form or email us directly.'}</p>
         <a href="#quote" className="home-button" onClick={() => call.current?.close()}>Get a Quote <ArrowUpRight size={16} /></a>
         <a className="home-email" href={COMMUNICATION.email.href}>{COMMUNICATION.email.address}</a>
       </div>
     </dialog>
     <dialog onKeyDown={trapDialogFocus} ref={menu} className="home-dialog home-menu-sheet" aria-labelledby="menu-title">
       <div className="home-dialog-inner"><button autoFocus className="home-icon-button home-dialog-close" aria-label="Close menu" onClick={() => menu.current?.close()}><X /></button>
-        <p className="home-eyebrow" id="menu-title">EXPLORE CLEANING NINJA</p>
+        <p className="home-eyebrow" id="menu-title">EXPLORE GLEAMIO CARPET CLEANING</p>
         <nav aria-label="Mobile navigation">{links.map(([label, href]) => <a key={href} href={href} onClick={() => menu.current?.close()}>{label}<ArrowUpRight size={20} /></a>)}</nav>
       </div>
     </dialog>

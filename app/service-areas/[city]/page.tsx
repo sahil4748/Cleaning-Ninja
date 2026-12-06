@@ -118,7 +118,7 @@ export default async function CityPage({
                 variant="display-l"
                 className="mt-4 mb-6 tracking-tight text-charcoal leading-none !text-[44px] sm:!text-[56px] lg:!text-[68px]"
               >
-                Cleaning Ninja <span className="text-olive italic">{city.city}.</span>
+                Gleamio Carpet Cleaning <span className="text-olive italic">{city.city}.</span>
               </Heading>
               <Body
                 variant="body-l"
@@ -332,13 +332,13 @@ export default async function CityPage({
         </Container>
       </Section>
 
-      {/* City Ninjas */}
+      {/* City cleaners */}
       {cityTeam.length > 0 ? (
         <Section surface="cream" spacing="default" className="border-y border-border">
           <Container width="wide">
             <FadeUp>
               <div className="max-w-3xl mb-12">
-                <Eyebrow tone="champagne">{city.city} Ninjas</Eyebrow>
+                <Eyebrow tone="champagne">{city.city} cleaners</Eyebrow>
                 <Heading
                   as="h2"
                   variant="h2"
@@ -438,7 +438,7 @@ export default async function CityPage({
                   className="tracking-tight leading-none text-cream !text-[32px] sm:!text-[44px] lg:!text-[52px]"
                 >
                   Pick a date.{' '}
-                  <span className="text-olive-soft italic">Pick your Ninja.</span>
+                  <span className="text-olive-soft italic">Pick your cleaner.</span>
                 </Heading>
                 <Body variant="body-l" className="text-cream/70 max-w-2xl">
                   90 seconds, clear summary, no quote runaround.

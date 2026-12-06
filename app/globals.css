@@ -1,5 +1,5 @@
 /* =============================================================================
-   Cleaning Ninja — Global Stylesheet
+   Gleamio Carpet Cleaning — Global Stylesheet
    Phase 3 Redevelopment — Draftly-grade kinetic premium build.
 
    Source of truth:
@@ -105,10 +105,10 @@
   --type-h3-size: clamp(18px, 1.5vw, 22px);
 
   /* ============================================================
-     Motion Easing — single curve everywhere: ninja-precision
+     Motion Easing — single curve everywhere: regal precision
      ============================================================ */
 
-  --ease-ninja: cubic-bezier(0.65, 0.05, 0.36, 1);
+  --ease-regal-legacy: cubic-bezier(0.65, 0.05, 0.36, 1);
   --ease-out-long: cubic-bezier(0.16, 1, 0.3, 1);
   --ease-apple: cubic-bezier(0.32, 0.72, 0, 1);
   --ease-out-soft: cubic-bezier(0.25, 0.46, 0.45, 0.94);
@@ -283,7 +283,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .mask-reveal > * {
-  animation: maskWipeIn var(--duration-cinematic) var(--ease-ninja) forwards;
+  animation: maskWipeIn var(--duration-cinematic) var(--ease-regal-legacy) forwards;
 }
 
 @keyframes maskWipeIn {
@@ -344,7 +344,7 @@ h1, h2, h3, h4, h5, h6 {
   }
 }
 
-/* Cleaning Ninja logo: sizing only. Never recolour, filter or decorate the supplied SVGs. */
+/* Gleamio Carpet Cleaning logo: sizing only. Never recolour, filter or decorate the supplied SVGs. */
 .cn-logo { display: inline-flex; align-items: center; line-height: 0; flex: none; }
 .cn-logo-tone { display: inline-flex; align-items: center; }
 .cn-logo img { height: var(--cn-logo-h, 44px); width: auto; max-width: none; object-fit: contain; display: block; }

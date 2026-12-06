@@ -25,7 +25,7 @@ const STEPS = [
   },
   {
     icon: UserCheck,
-    title: 'Meet your Ninja',
+    title: 'Meet your cleaner',
     body: 'Same cleaner every time, for regular bookings. Photo and bio sent ahead.',
   },
   {
@@ -179,7 +179,7 @@ export default function Process() {
                   How it works
                 </Eyebrow>
                 <Heading as="h2" id="process-heading" variant="display-xl" tone="bone" balance>
-                  <SplitText>How a Cleaning Ninja booking</SplitText>{' '}
+                  <SplitText>How a Gleamio Carpet Cleaning booking</SplitText>{' '}
                   <span className="text-olive"><SplitText>actually works.</SplitText></span>
                 </Heading>
               </Stack>

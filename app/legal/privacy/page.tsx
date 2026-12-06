@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import LegalPage from "@/components/homepage/renewal/LegalPage";
 export const metadata: Metadata = {
-  title: "Privacy — Cleaning Ninja",
+  title: "Privacy — Gleamio Carpet Cleaning",
   description: "Information about preparing and sending a cleaning enquiry.",
   robots: { index: false, follow: false },
   alternates: { canonical: "/legal/privacy" },
@@ -10,20 +10,20 @@ export default function PrivacyPage() {
   return (
     <LegalPage
       title="Your privacy matters."
-      intro="A clear explanation of the information you share when you ask Cleaning Ninja for a quote."
+      intro="A clear explanation of the information you share when you ask Gleamio Carpet Cleaning for a quote."
     >
       <h2>Preparing your enquiry</h2>
       <p>
         The form helps you prepare an email with your service, name, phone
         number and suburb or postcode. You can also include your email address
         and details about the clean. These details stay in the page while you
-        review them; completing the form does not send them to Cleaning Ninja.
+        review them; completing the form does not send them to Gleamio Carpet Cleaning.
       </p>
       <h2>Sending by email</h2>
       <p>
         Choosing “Send by email” opens your email app with your enquiry filled
         in. You can review or change it before sending. Your email provider
-        handles that message under its own privacy practices. Cleaning Ninja
+        handles that message under its own privacy practices. Gleamio Carpet Cleaning
         receives the details when you send the email to{" "}
         <a href="mailto:contact@cleaningninja.co">contact@cleaningninja.co</a>.
       </p>

@@ -42,7 +42,7 @@ export default function Hero() {
               transition={{ duration: 0.6, ease: [0.65, 0.05, 0.36, 1], delay: reduced ? 0 : 0.2 }}
             >
               <Eyebrow tone="champagne" withRule>
-                Ninja-precision home cleaning · Australia-wide
+                Precision home cleaning · Australia-wide
               </Eyebrow>
             </motion.div>
 

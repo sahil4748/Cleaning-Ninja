@@ -144,7 +144,7 @@ export default function PricingPage() {
               },
               {
                 title: 'No travel charges',
-                body: 'Your Ninja lives in the city they service. No "depot to suburb" surcharge.',
+                body: 'Your cleaner lives in the city they service. No "depot to suburb" surcharge.',
               },
               {
                 title: 'No surprise add-ons',
@@ -183,7 +183,7 @@ export default function PricingPage() {
                     Common questions. <span className="text-olive italic">Direct answers.</span>
                   </Heading>
                   <Body variant="body" className="text-charcoal/75">
-                    Still uncertain? Ring the team on 1300 NINJAS or send
+                    Still uncertain? Send
                     through your enquiry — we respond within one business
                     day.
                   </Body>

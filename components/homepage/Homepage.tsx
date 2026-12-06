@@ -122,7 +122,7 @@ export default function Homepage() {
           </a>
           <div className="at-finale-line">
             <span>Your space, beautifully considered.</span>
-            <span>Cleaning Ninja · Australia</span>
+            <span>Gleamio Carpet Cleaning · Australia</span>
           </div>
         </section>
       </main>
@@ -130,14 +130,14 @@ export default function Homepage() {
         <div className="at-footer-top">
           <Link href="/" className="at-small-brand">
             <Mark />
-            cleaning ninja
+            gleamio carpet cleaning
           </Link>
           <a href="mailto:contact@cleaningninja.co">
             contact@cleaningninja.co <Arrow />
           </a>
         </div>
         <div className="at-footer-nav">
-          <span>© {new Date().getFullYear()} Cleaning Ninja</span>
+          <span>© {new Date().getFullYear()} Gleamio Carpet Cleaning</span>
           <nav aria-label="Footer navigation">
             <a href="#services">Services</a>
             <a href="#coverage">Service areas</a>

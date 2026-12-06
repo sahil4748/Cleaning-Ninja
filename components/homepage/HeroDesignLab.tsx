@@ -15,13 +15,13 @@ export default function HeroDesignLab({ direction }: { direction: HeroDesign }) 
     : ['Bring your space', 'back to calm.']
 
   return <section className={`home-hero home-hero-h01 hero-lab hero-lab-${direction}`} aria-labelledby="hero-title">
-    <div className="ninja-media" aria-hidden="true">
-      <picture className="ninja-resolved">
+    <div className="brand-media" aria-hidden="true">
+      <picture className="brand-resolved">
         <source media="(min-width: 768px)" srcSet={desktop.srcSet} sizes="100vw" />
         <img {...mobile} alt="" />
       </picture>
     </div>
-    <p className="lab-eyebrow">CLEANING NINJA</p>
+    <p className="lab-eyebrow">GLEAMIO CARPET CLEANING</p>
     <h1 id="hero-title" className="lab-title">{lines.map((line, index) => <span key={line} className={`lab-line lab-line-${index + 1}`}>{line}{index < lines.length - 1 ? ' ' : ''}</span>)}</h1>
     {direction === 'd' ? <div className="lab-details">
       <p className="home-hero-description lab-description">Cleaning services across major Australian cities, with a simple quote-first process.</p>

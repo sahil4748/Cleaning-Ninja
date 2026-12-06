@@ -149,7 +149,7 @@ test("standalone route preserves content, metadata, media and quote access", asy
   expect((await page.goto(routePath))?.status()).toBe(200);
   await settleImages(page);
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(/Carpet\s*cleaning/i);
-  await expect(page).toHaveTitle("Carpet Cleaning | Cleaning Ninja");
+  await expect(page).toHaveTitle("Carpet Cleaning | Gleamio Carpet Cleaning");
   await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", `https://cleaningninja.co${routePath}`);
   await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", /noindex.*nofollow/);
   await expect(page.locator('meta[property="og:image"]')).toHaveAttribute("content", "https://cleaningninja.co/media/carpet-cleaning/poster.webp");
@@ -474,8 +474,8 @@ test.describe("without JavaScript", () => {
     await expect(page.locator(".cp-film video")).not.toHaveAttribute("src", /.+/);
     await noRunway(page);
     await offersAnchor(page);
-    await expect(page.getByRole("link", { name: "email Cleaning Ninja", exact: true })).toBeVisible();
-    await expect(page.getByRole("link", { name: "email Cleaning Ninja", exact: true })).toHaveAttribute("href", "mailto:contact@cleaningninja.co");
+    await expect(page.getByRole("link", { name: "email Gleamio Carpet Cleaning", exact: true })).toBeVisible();
+    await expect(page.getByRole("link", { name: "email Gleamio Carpet Cleaning", exact: true })).toHaveAttribute("href", "mailto:contact@cleaningninja.co");
     await expect(page.locator(".cp-submit")).toBeDisabled();
   });
 });

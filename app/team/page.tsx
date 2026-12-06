@@ -14,11 +14,11 @@ import { breadcrumbSchema } from '@/lib/schema'
 import { TeamGrid } from './TeamGrid'
 
 export const metadata: Metadata = {
-  title: 'Meet the Cleaning Ninja Team — Named Cleaners, Six Cities',
+  title: 'Meet the Gleamio Carpet Cleaning Team — Named Cleaners, Six Cities',
   description:
-    'Browse the Cleaning Ninja team roster across Sydney, Melbourne, Brisbane, Perth, Adelaide and the Gold Coast.',
+    'Browse the Gleamio Carpet Cleaning team roster across Sydney, Melbourne, Brisbane, Perth, Adelaide and the Gold Coast.',
   keywords: [
-    'cleaning ninja team',
+    'gleamio carpet cleaning team',
     'professional cleaners australia',
     'house cleaners sydney',
     'cleaners melbourne',
@@ -63,7 +63,7 @@ export default function TeamPage() {
                 </span>
               </div>
               <Eyebrow tone="champagne" withRule>
-                The Ninjas
+                The cleaners
               </Eyebrow>
               <Heading
                 as="h1"
@@ -123,7 +123,7 @@ export default function TeamPage() {
           <FadeUp>
             <div className="text-center">
               <Stack gap="6" align="center">
-                <Eyebrow tone="bone">Become a Ninja</Eyebrow>
+                <Eyebrow tone="bone">Join the team</Eyebrow>
                 <Heading
                   as="h2"
                   variant="display-l"

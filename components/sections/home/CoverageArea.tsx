@@ -42,7 +42,7 @@ export default function CoverageArea() {
             </div>
             <div className="md:col-span-5">
               <Body variant="body-l" className="text-charcoal/80 max-w-[44ch]">
-                Cleaning Ninja lists service pages for Sydney, Melbourne, Brisbane, Perth, Adelaide and the Gold Coast. Pick your city for suburb pages and local pricing.
+                Gleamio Carpet Cleaning lists service pages for Sydney, Melbourne, Brisbane, Perth, Adelaide and the Gold Coast. Pick your city for suburb pages and local pricing.
               </Body>
             </div>
           </div>

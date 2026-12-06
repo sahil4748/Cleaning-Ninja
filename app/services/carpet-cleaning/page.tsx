@@ -20,9 +20,9 @@ const serif = Instrument_Serif({
 });
 
 const path = "/services/carpet-cleaning";
-const title = "Carpet Cleaning | Cleaning Ninja";
+const title = "Carpet Cleaning | Gleamio Carpet Cleaning";
 const description =
-  "Explore professional carpet cleaning, our cleaning process and the benefits of fresh carpets. Request a free personalised quote from Cleaning Ninja.";
+  "Explore professional carpet cleaning, our cleaning process and the benefits of fresh carpets. Request a free personalised quote from Gleamio Carpet Cleaning.";
 const image = {
   url: "/media/carpet-cleaning/poster.webp",
   width: 1920,

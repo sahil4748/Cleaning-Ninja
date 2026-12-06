@@ -7,7 +7,7 @@ import { BUSINESS } from '@/content/navigation'
 
 export const metadata: Metadata = {
   title: 'Insurance & Compliance',
-  description: 'Cleaning Ninja insurance and compliance documentation page. Final certificates should be verified before launch.',
+  description: 'Gleamio Carpet Cleaning insurance and compliance documentation page. Final certificates should be verified before launch.',
   alternates: { canonical: '/legal/insurance' },
 }
 
@@ -15,7 +15,7 @@ export default function InsurancePage() {
   return (
     <LegalLayout
       title="Insurance & Compliance"
-      intro="Cleaning Ninja compliance documentation is listed here for review. Final certificate details should be verified before launch."
+      intro="Gleamio Carpet Cleaning compliance documentation is listed here for review. Final certificate details should be verified before launch."
       updated="1 May 2026"
       current="insurance"
     >

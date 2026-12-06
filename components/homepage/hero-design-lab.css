@@ -61,7 +61,7 @@
 /* Intermediate widths keep H-01; use a compact composition without a fixed overlay. */
 @media (min-width: 768px) and (max-width: 1199px) {
   .home-prototype[data-hero-design] .hero-lab { height: max(620px, 62vw); --lab-edge: 43vw; }
-  .hero-lab .ninja-media img { object-position: 35% 50%; }
+  .hero-lab .brand-media img { object-position: 35% 50%; }
   .home-prototype .hero-lab-a .lab-title { font-size: 6.8vw; }
   .home-prototype .hero-lab-b .lab-title { font-size: 6.2vw; }
   .home-prototype .hero-lab-c .lab-title { font-size: 4.9vw; }

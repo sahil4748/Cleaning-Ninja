@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /* eslint-disable no-console */
 /**
- * Cleaning Ninja — Banned-content scanner
+ * Gleamio Carpet Cleaning — Banned-content scanner
  *
  * Scans app/, components/, content/, lib/ for content that violates the
  * blueprint (placeholder phones, fake addresses, unsupported claims, fake
@@ -40,7 +40,7 @@ interface Rule {
 const RULES: Rule[] = [
   // Phone placeholders
   { pattern: /1300\s?000\s?123/g, label: 'Placeholder phone "1300 000 123"', severity: 'critical' },
-  { pattern: /1800[-\s]?NINJA/gi, label: 'Placeholder phone "1800-NINJA"', severity: 'critical' },
+  { pattern: /\b1[38]00[-\s]?[A-Z]{5,}\b/g, label: "Placeholder vanity phone number", severity: 'critical' },
   { pattern: /tel:180064652/g, label: 'Placeholder phone link "tel:180064652"', severity: 'critical' },
   { pattern: /tel:1300000123/g, label: 'Placeholder phone link "tel:1300000123"', severity: 'critical' },
 
@@ -88,7 +88,7 @@ const RULES: Rule[] = [
   { pattern: /\bfair\s+dinkum\b/gi, label: 'Slang in brand voice "fair dinkum"', severity: 'medium' },
   { pattern: /\bno\s+dramas\b/gi, label: 'Slang in brand voice "no dramas"', severity: 'medium' },
 
-  // US English — Cleaning Ninja is AU English.
+  // US English — Gleamio Carpet Cleaning is AU English.
   // Lookbehind/lookahead excludes CSS-variable, Tailwind-utility, and CSS-property
   // contexts (e.g. --color-ink, transition-colors, color:, scroll-behavior, optimizeLegibility).
   { pattern: /(?<![\w-])odors?\b/g, label: 'US English "odor(s)" — use "odour(s)"', severity: 'medium' },
@@ -204,7 +204,7 @@ for (const file of allFiles) {
 
 // ---- Output ----
 console.log()
-console.log(bold('Cleaning Ninja — banned-content scanner'))
+console.log(bold('Gleamio Carpet Cleaning — banned-content scanner'))
 console.log(dim('Phase 1 mode: warn only. Will fail the build in Phase 8.'))
 console.log()
 

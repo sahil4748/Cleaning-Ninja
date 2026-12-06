@@ -31,8 +31,8 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: 'Cleaning Ninja — Carpet & Upholstery Cleaning',
-    template: '%s | Cleaning Ninja',
+    default: 'Gleamio Carpet Cleaning — Carpet & Upholstery Cleaning',
+    template: '%s | Gleamio Carpet Cleaning',
   },
   description:
     'Order, restored. Carpet, upholstery, rug, leather, tile and commercial cleaning, with selected packages and a free personalised quote.',
@@ -56,8 +56,8 @@ export const metadata: Metadata = {
     type: 'website',
     locale: 'en_AU',
     url: SITE_URL,
-    siteName: 'Cleaning Ninja',
-    title: 'Cleaning Ninja — Carpet & Upholstery Cleaning',
+    siteName: 'Gleamio Carpet Cleaning',
+    title: 'Gleamio Carpet Cleaning — Carpet & Upholstery Cleaning',
     description:
       'Order, restored. Carpet, upholstery, rug, leather, tile and commercial cleaning, with selected packages and a free personalised quote.',
     images: [
@@ -65,13 +65,13 @@ export const metadata: Metadata = {
         url: '/og-logo-card-1200x630.png',
         width: 1200,
         height: 630,
-        alt: 'Cleaning Ninja',
+        alt: 'Gleamio Carpet Cleaning',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Cleaning Ninja — Carpet & Upholstery Cleaning',
+    title: 'Gleamio Carpet Cleaning — Carpet & Upholstery Cleaning',
     description:
       'Order, restored. Carpet, upholstery, rug, leather, tile and commercial cleaning, with selected packages and a free personalised quote.',
     images: ['/og-logo-card-1200x630.png'],

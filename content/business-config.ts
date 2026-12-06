@@ -15,7 +15,7 @@ export interface BusinessConfig {
   packageVisibility: 'enquiry-concepts' | 'hidden'
 }
 export const BUSINESS_CONFIG: Readonly<BusinessConfig> = Object.freeze({
-  businessName: 'Cleaning Ninja', canonicalDomain: 'cleaningninja.co',
+  businessName: 'Gleamio Carpet Cleaning', canonicalDomain: 'cleaningninja.co',
   primaryEmail: 'contact@cleaningninja.co', publicPhone: null,
   phoneEnabled: false, aiVoiceEnabled: false, callbackEnabled: false,
   primaryMarket: 'Brisbane', coverageStatus: 'pending', quoteMode: 'enabled',

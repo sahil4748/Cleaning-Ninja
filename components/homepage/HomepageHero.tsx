@@ -13,7 +13,7 @@ export default function HomepageHero() {
   const { props: desktop } = getImageProps({ ...common, src: heroMedia('desktop').poster, sizes: desktopSizes, width: 5504, height: 3072 })
   const { props: mobile } = getImageProps({ ...common, src: heroMedia('mobile').poster, width: 3072, height: 5504 })
   return <section className="home-hero home-hero-h01 service-led-hero" aria-labelledby="hero-title">
-    <div ref={media} className="ninja-media" aria-hidden="true" data-media-slots="H-01 H-03 H-04"><picture className="ninja-resolved">
+    <div ref={media} className="brand-media" aria-hidden="true" data-media-slots="H-01 H-03 H-04"><picture className="brand-resolved">
       <source media="(min-width: 768px)" srcSet={desktop.srcSet} sizes={desktopSizes} />
       <img {...mobile} alt="" />
     </picture></div>
