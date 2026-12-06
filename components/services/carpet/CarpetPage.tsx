@@ -7,6 +7,7 @@ import { Logo } from "@/components/brand/Logo";
 import { offers, services } from "@/components/homepage/renewal/content";
 import { getService } from "@/content/service-catalogue";
 import { BUSINESS_CONFIG } from "@/content/business-config";
+import MobileCtaBar from "@/components/brand/MobileCtaBar";
 import Film from "./Film";
 import QuoteForm from "./QuoteForm";
 import { carpetCare, carpetMethods, carpetOverview } from "./content";
@@ -58,7 +59,7 @@ export default function CarpetPage() {
     <div className="cp-page">
       <a href="#cp-main" className="cp-skip">Skip to content</a>
       <header className="cp-nav">
-        <Link href="/" prefetch={false} aria-label="Gleamio Carpet Cleaning home" className="cp-logo"><Logo tone="light" height={40} /></Link>
+        <Link href="/" prefetch={false} aria-label="Gleamio Carpet Cleaning home" className="cp-logo"><Logo tone="light" height={56} /></Link>
         <nav aria-label="Main navigation"><Link href="/" prefetch={false}>Home</Link><Link href="/#services" prefetch={false}>Our services</Link></nav>
         <button type="button" className="cp-button cp-button-small" disabled={sending} onClick={() => requestQuote()}>Get a Free Quote <ArrowUpRight size={17} aria-hidden="true" /></button>
       </header>
@@ -131,10 +132,10 @@ export default function CarpetPage() {
       </main>
 
       <footer className="cp-footer">
-        <div className="cp-footer-main"><Link href="/" prefetch={false} aria-label="Gleamio Carpet Cleaning home"><Logo tone="dark" height={44} /></Link><p>Order, restored.<br />Room for living.</p><a href={`mailto:${BUSINESS_CONFIG.primaryEmail}`}>{BUSINESS_CONFIG.primaryEmail}<ArrowUpRight size={16} aria-hidden="true" /></a></div>
+        <div className="cp-footer-main"><Link href="/" prefetch={false} aria-label="Gleamio Carpet Cleaning home"><Logo tone="dark" height={68} /></Link><p>Order, restored.<br />Room for living.</p><a href={`mailto:${BUSINESS_CONFIG.primaryEmail}`}>{BUSINESS_CONFIG.primaryEmail}<ArrowUpRight size={16} aria-hidden="true" /></a></div>
         <div className="cp-footer-bottom"><span>© {new Date().getFullYear()} Gleamio Carpet Cleaning</span><nav aria-label="Footer navigation"><Link href="/legal/privacy" prefetch={false}>Privacy</Link><Link href="/legal/terms" prefetch={false}>Terms</Link><Link href="/#services" prefetch={false}>All services</Link></nav></div>
       </footer>
-      <div className="cp-sticky" hidden={!sticky}><button type="button" className="cp-button" disabled={sending} onClick={() => requestQuote()}>Get a Free Quote<ArrowUpRight size={19} aria-hidden="true" /></button></div>
+      <MobileCtaBar visible={sticky} label="Get a Free Quote" disabled={sending} onQuote={() => requestQuote()} />
     </div>
   );
 }

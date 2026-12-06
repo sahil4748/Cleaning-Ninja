@@ -53,7 +53,7 @@ export default function LegalPage({
           href="/"
           aria-label="Gleamio Carpet Cleaning home"
         >
-          <Brand />
+          <Brand tone="dark" />
         </Link>
         <a href="mailto:contact@cleaningninja.co">contact@cleaningninja.co</a>
         <span>Room to breathe.</span>

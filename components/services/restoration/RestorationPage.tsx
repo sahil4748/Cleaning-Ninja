@@ -1,5 +1,5 @@
 "use client";
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowDown, ArrowUpRight } from "lucide-react";
@@ -8,6 +8,7 @@ import CarpetMoment from "./CarpetMoment";
 import RestorationFilm from "./RestorationFilm";
 import Packages from "./Packages";
 import QuoteForm from "./QuoteForm";
+import MobileCtaBar from "@/components/brand/MobileCtaBar";
 import { useRestorationMotion } from "./useRestorationMotion";
 import type { QuoteSelection } from "./content";
 import "./restoration.css";
@@ -17,7 +18,15 @@ export default function RestorationPage() {
   const [selection, setSelection] = useState<QuoteSelection>({ service: "" });
   const [resetKey, setResetKey] = useState(0);
   const [busy, setBusy] = useState(false);
+  const [quoteInView, setQuoteInView] = useState(false);
   useRestorationMotion(root);
+  useEffect(() => {
+    const target = document.getElementById("quote");
+    if (!target) return;
+    const io = new IntersectionObserver(([entry]) => setQuoteInView(entry.isIntersecting), { threshold: 0.15 });
+    io.observe(target);
+    return () => io.disconnect();
+  }, []);
   function quote(next?: QuoteSelection) {
     if (busy) return;
     setSelection(next || { service: "" });
@@ -213,16 +222,18 @@ export default function RestorationPage() {
           </nav>
         </div>
       </footer>
-      <div className="ar-mobile-quote">
-        <a href="#collection">
-          11 services
-          <ArrowDown size={14} aria-hidden />
-        </a>
-        <button disabled={busy} onClick={() => quote()}>
-          Get a Free Quote
-          <ArrowUpRight size={16} aria-hidden />
-        </button>
-      </div>
+      <MobileCtaBar
+        visible={!quoteInView}
+        label="Get a Free Quote"
+        disabled={busy}
+        onQuote={() => quote()}
+        secondary={
+          <a href="#collection" className="ar-mbar-link">
+            11 services
+            <ArrowDown size={14} aria-hidden />
+          </a>
+        }
+      />
     </div>
   );
 }
