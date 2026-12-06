@@ -31,11 +31,11 @@ export default function Header() {
   return (
     <header
       className={cn(
-        'fixed inset-x-0 top-0 z-[30] bg-charcoal text-cream transition-shadow duration-300',
+        'fixed inset-x-0 top-0 z-[30] bg-charcoal text-cream border-b border-olive-soft/30 [padding-top:env(safe-area-inset-top)] transition-shadow duration-300',
         scrolled && 'shadow-[0_1px_0_0_rgba(245,240,232,0.08)]',
       )}
     >
-      <div className="mx-auto flex h-16 w-full max-w-[1440px] items-center justify-between px-4 sm:px-6 md:px-10 lg:h-20 lg:px-16 xl:px-20">
+      <div className="mx-auto flex h-[76px] w-full max-w-[1440px] items-center justify-between px-4 sm:px-6 md:px-10 lg:h-[88px] lg:px-16 xl:px-20">
         <div className="flex items-center justify-start">
           <Link
             href="/"
@@ -43,7 +43,7 @@ export default function Header() {
             data-magnetic
             className="group inline-flex items-center gap-2.5"
           >
-            <Logo tone="dark" height={44} />
+            <Logo tone="dark" height={48} />
           </Link>
         </div>
 
@@ -82,7 +82,7 @@ export default function Header() {
               variant="primary-light"
               size="sm"
               data-magnetic
-              className="h-10 px-5 text-[14px] bg-olive-deep border-olive-deep text-cream hover:bg-olive hover:border-olive shadow-md hover:shadow-lg hover:-translate-y-[1px] transition-all duration-200"
+              className="h-10 px-5 text-[14px] bg-gold border-gold text-navy font-semibold hover:bg-gold-light hover:border-gold-light shadow-md hover:shadow-lg hover:-translate-y-[1px] transition-all duration-200"
             >
               Get a Quote
             </Button>
@@ -94,7 +94,7 @@ export default function Header() {
               href="/book"
               variant="primary-light"
               size="sm"
-              className="h-9 px-3.5 text-[12px] bg-olive-deep border-olive-deep text-cream hover:bg-olive"
+              className="min-h-[44px] px-4 text-[13px] font-semibold bg-gold border-gold text-navy hover:bg-gold-light"
             >
               Quote
             </Button>
@@ -104,7 +104,7 @@ export default function Header() {
               aria-label={mobileOpen ? 'Close menu' : 'Open menu'}
               aria-expanded={mobileOpen}
               aria-controls="mobile-nav"
-              className="flex h-10 w-10 items-center justify-center text-cream cursor-pointer"
+              className="flex h-11 w-11 items-center justify-center text-cream cursor-pointer"
             >
               {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
             </button>

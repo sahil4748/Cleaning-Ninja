@@ -39,12 +39,12 @@ export default function MobileStickyCta() {
         href="/book"
         tabIndex={visible ? undefined : -1}
         className={cn(
-          'flex h-12 w-full items-center justify-center rounded-[4px]',
-          'bg-olive-deep text-cream border border-olive-deep',
-          'font-body text-[15px] font-medium',
+          'flex h-12 w-full items-center justify-center rounded-full',
+          'bg-gold text-navy border border-gold',
+          'font-body text-[16px] font-semibold',
           'transition-colors duration-200',
-          'hover:bg-olive hover:border-olive',
-          'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-olive focus-visible:ring-offset-2 focus-visible:ring-offset-charcoal',
+          'hover:bg-gold-light hover:border-gold-light',
+          'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-focus-dark focus-visible:ring-offset-2 focus-visible:ring-offset-charcoal',
         )}
       >
         Get a Quote

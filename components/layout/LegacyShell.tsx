@@ -12,7 +12,7 @@ import { PageLoader } from '@/components/motion/PageLoader'
 export default function LegacyShell({ children }: { children: ReactNode }) {
   return <MotionProvider><LenisProvider>
     <PageLoader /><SparkleCursor /><Header />
-    <main className="pt-16 lg:pt-20 pb-24 lg:pb-0">{children}</main>
+    <main className="pt-[76px] lg:pt-[88px] pb-24 lg:pb-0">{children}</main>
     <Footer /><MobileStickyCta />
   </LenisProvider></MotionProvider>
 }
