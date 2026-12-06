@@ -1,23 +1,9 @@
 import type { Metadata } from "next";
-import { Hanken_Grotesk, Instrument_Serif } from "next/font/google";
 import CarpetPage from "@/components/services/carpet/CarpetPage";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { breadcrumbSchema } from "@/lib/schema";
 import { SITE_CONFIG, SITE_URL } from "@/lib/site-config";
 
-const sans = Hanken_Grotesk({
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
-  variable: "--renewal-sans",
-  display: "swap",
-});
-const serif = Instrument_Serif({
-  subsets: ["latin"],
-  weight: "400",
-  style: ["normal", "italic"],
-  variable: "--renewal-serif",
-  display: "swap",
-});
 
 const path = "/services/carpet-cleaning";
 const title = "Carpet Cleaning | Gleamio Carpet Cleaning";
@@ -52,7 +38,7 @@ export const metadata: Metadata = {
 
 export default function CarpetCleaningPage() {
   return (
-    <div className={`${sans.variable} ${serif.variable}`}>
+    <>
       <JsonLd
         data={[
           {
@@ -70,6 +56,6 @@ export default function CarpetCleaningPage() {
         ]}
       />
       <CarpetPage />
-    </div>
+    </>
   );
 }

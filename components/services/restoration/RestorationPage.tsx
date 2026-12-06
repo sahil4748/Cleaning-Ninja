@@ -41,10 +41,10 @@ export default function RestorationPage() {
       <header className="ar-header">
         <Link href="/" className="ar-logo" aria-label="Gleamio Carpet Cleaning home">
           <Image
-            src="/branding/logo-dark.svg"
+            src="/branding/logo-horizontal-gold-ivory.svg"
             alt="Gleamio Carpet Cleaning"
-            width={1856}
-            height={409}
+            width={1347}
+            height={472}
           />
         </Link>
         <nav aria-label="Services navigation">
@@ -200,10 +200,10 @@ export default function RestorationPage() {
         <div className="ar-footer-bottom">
           <Link href="/" className="ar-footer-logo">
             <Image
-              src="/branding/logo-dark.svg"
+              src="/branding/logo-horizontal-gold-ivory.svg"
               alt="Gleamio Carpet Cleaning home"
-              width={1856}
-              height={409}
+              width={1347}
+              height={472}
             />
           </Link>
           <p>Spaces cared for. Life lived in.</p>

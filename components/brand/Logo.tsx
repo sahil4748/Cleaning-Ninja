@@ -1,23 +1,19 @@
-/* eslint-disable @next/next/no-img-element */
 import type { CSSProperties } from 'react'
+import { BRAND_NAME, GleamioLogo } from './GleamioLogo'
 
 /**
- * Gleamio Carpet Cleaning logo (outlined SVGs in /public/branding), used unmodified.
- * - tone="light": for white, beige and light surfaces.
- * - tone="dark": for dark, photographic, teal and overlay surfaces.
- * - tone="auto": renders both; the caller's CSS shows one by ancestor state, so the
- *   supplied files are swapped, never recoloured.
- * - compact: below 480px the tagline-free lockup is used, below 360px the CN mark.
+ * Gleamio Carpet Cleaning logo (inline SVG generated from brand/final).
+ * - tone="light": for paper, ivory and other light surfaces (navy + text gold).
+ * - tone="dark": for navy, photographic and overlay surfaces (ivory + royal gold).
+ * - tone="auto": renders both; the caller's CSS shows one by ancestor state.
+ * - compact: at 360px and below the mark replaces the horizontal lockup.
+ * `height` is the height of the full lockup; "CARPET CLEANING" stays legible from ~48px.
  */
 type Tone = 'light' | 'dark' | 'auto'
 
-const FULL = { light: '/branding/logo-light.svg', dark: '/branding/logo-dark.svg' }
-const COMPACT = { light: '/branding/logo-compact-light.svg', dark: '/branding/logo-compact-dark.svg' }
-const MARK = '/branding/logo-mark-primary.svg'
-
 export function Logo({
   tone = 'light',
-  height = 44,
+  height = 52,
   compact = true,
   className = '',
 }: {
@@ -26,24 +22,19 @@ export function Logo({
   compact?: boolean
   className?: string
 }) {
-  const style = { '--cn-logo-h': `${height}px` } as CSSProperties
+  const style = { '--gl-logo-h': `${height}px` } as CSSProperties
   const tones = tone === 'auto' ? (['light', 'dark'] as const) : ([tone] as const)
   return (
     <span
       role="img"
-      aria-label="Gleamio Carpet Cleaning"
-      className={`cn-logo${compact ? ' cn-logo--compact' : ''} ${className}`.trim()}
+      aria-label={BRAND_NAME}
+      className={`gl-brand${compact ? ' gl-brand--compact' : ''} ${className}`.trim()}
       style={style}
     >
       {tones.map((t) => (
-        <span key={t} className={`cn-logo-tone cn-logo-tone--${t}`} aria-hidden="true">
-          <img className="cn-logo-full" src={FULL[t]} alt="" width={1856} height={409} />
-          {compact && (
-            <>
-              <img className="cn-logo-lockup" src={COMPACT[t]} alt="" width={1862} height={409} />
-              <img className="cn-logo-mark" src={MARK} alt="" width={439} height={409} />
-            </>
-          )}
+        <span key={t} className={`gl-brand-tone gl-brand-tone--${t}`} aria-hidden="true">
+          <GleamioLogo variant="horizontal" tone={t} decorative className="gl-brand-full" />
+          {compact && <GleamioLogo variant="mark" tone={t} decorative className="gl-brand-mark" />}
         </span>
       ))}
     </span>

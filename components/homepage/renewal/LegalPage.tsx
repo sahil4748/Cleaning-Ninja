@@ -1,21 +1,7 @@
 import type { ReactNode } from "react";
 import Link from "next/link";
-import { Cormorant_Garamond, DM_Sans } from "next/font/google";
 import { Arrow, Brand } from "./Primitives";
 import "./legal.css";
-
-const serif = Cormorant_Garamond({
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
-  style: ["normal", "italic"],
-  variable: "--renewal-serif",
-  display: "swap",
-});
-const sans = DM_Sans({
-  subsets: ["latin"],
-  variable: "--renewal-sans",
-  display: "swap",
-});
 
 export default function LegalPage({
   title,
@@ -27,7 +13,7 @@ export default function LegalPage({
   children: ReactNode;
 }) {
   return (
-    <div className={`${serif.variable} ${sans.variable} rn-legal-page`}>
+    <div className="rn-legal-page">
       <a className="rn-legal-skip" href="#rn-legal-content">
         Skip to content
       </a>

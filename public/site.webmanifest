@@ -1,6 +1,6 @@
 {
-  "name": "Cleaning Ninja",
-  "short_name": "Cleaning Ninja",
+  "name": "Gleamio Carpet Cleaning",
+  "short_name": "Gleamio",
   "icons": [
     {
       "src": "/android-chrome-192x192.png",
@@ -19,7 +19,7 @@
       "purpose": "maskable"
     }
   ],
-  "theme_color": "#06768D",
-  "background_color": "#F7F4EE",
+  "theme_color": "#111E33",
+  "background_color": "#111E33",
   "display": "standalone"
 }

@@ -28,10 +28,10 @@
 .rs-skip:focus { top: 12px; }
 
 /* identity: supplied logo pack; tone follows the nav state, assets are swapped, never recoloured */
-.rs-nav .cn-logo-tone--light { display: none; }
-.rs-nav.is-solid .cn-logo-tone--light, .rs-nav.is-bright:not(.is-solid) .cn-logo-tone--light { display: inline-flex; }
-.rs-nav.is-solid .cn-logo-tone--dark, .rs-nav.is-bright:not(.is-solid) .cn-logo-tone--dark { display: none; }
-@media (max-width: 899px) { .rs-logo { --cn-logo-h: 38px; } }
+.rs-nav .gl-brand-tone--light { display: none; }
+.rs-nav.is-solid .gl-brand-tone--light, .rs-nav.is-bright:not(.is-solid) .gl-brand-tone--light { display: inline-flex; }
+.rs-nav.is-solid .gl-brand-tone--dark, .rs-nav.is-bright:not(.is-solid) .gl-brand-tone--dark { display: none; }
+@media (max-width: 899px) { .rs-logo { --gl-logo-h: 38px; } }
 
 /* nav */
 .rs-nav {
