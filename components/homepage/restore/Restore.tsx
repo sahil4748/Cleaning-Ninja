@@ -7,6 +7,7 @@ import { Arrow, Wordmark } from "./Mark";
 import RoomStage from "./RoomStage";
 import { services, offers, faqs } from "../renewal/content";
 import QuotePanel from "./QuotePanel";
+import MobileCtaBar from "@/components/brand/MobileCtaBar";
 import "./restore.css";
 
 type Selection = { service: string; packageName: string; suburb?: string };
@@ -502,9 +503,7 @@ export default function Restore() {
         </div>
       </footer>
 
-      <button className={`rs-sticky${stickyCta ? " is-on" : ""}`} onClick={() => toQuote(selection)} tabIndex={stickyCta ? 0 : -1} aria-hidden={!stickyCta}>
-        Get a free quote <Arrow />
-      </button>
+      <MobileCtaBar visible={stickyCta} onQuote={() => toQuote(selection)} />
     </div>
   );
 }
