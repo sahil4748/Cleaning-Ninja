@@ -1,0 +1,10 @@
+{
+  "*": {
+    "added": ["[aria-label] Email us"],
+    "removed": []
+  },
+  "/this-page-does-not-exist": {
+    "added": ["STATUS: READY"],
+    "removed": ["STATUS: SHURIKEN"]
+  }
+}

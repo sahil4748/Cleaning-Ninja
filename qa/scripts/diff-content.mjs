@@ -25,7 +25,8 @@ const args = process.argv.slice(2);
 const flags = new Set(args.filter((a) => a.startsWith('--')));
 const jsonIdx = args.indexOf('--json');
 const jsonOut = jsonIdx >= 0 ? args[jsonIdx + 1] : null;
-const [baseFile, newFile] = args.filter((a, i) => !a.startsWith('--') && !(jsonIdx >= 0 && i === jsonIdx + 1));
+const allowArgIdx = args.indexOf('--allow');
+const [baseFile, newFile] = args.filter((a, i) => !a.startsWith('--') && !(jsonIdx >= 0 && i === jsonIdx + 1) && !(allowArgIdx >= 0 && i === allowArgIdx + 1));
 if (!baseFile || !newFile) {
   console.error('usage: node qa/scripts/diff-content.mjs <baseline.json> <new.json> [--strict] [--strict-brand] [--json out.json]');
   process.exit(2);
@@ -33,6 +34,9 @@ if (!baseFile || !newFile) {
 const base = JSON.parse(fs.readFileSync(baseFile, 'utf8'));
 const next = JSON.parse(fs.readFileSync(newFile, 'utf8'));
 
+const allowIdx = args.indexOf('--allow');
+const allowFile = allowIdx >= 0 ? args[allowIdx + 1] : null;
+const ALLOW = allowFile ? JSON.parse(fs.readFileSync(allowFile, 'utf8')) : {};
 const norm = (s) => String(s).normalize('NFC').replace(/[  -​  　]/g, ' ').replace(/\s+/g, ' ').trim();
 const PROTECT = /cleaningninja\.co/gi;
 const mask = (s) => s.replace(PROTECT, '\u0000CNCO\u0000');
@@ -167,6 +171,15 @@ for (const page of pages) {
     return true;
   });
 
+  // 6. explicit, reviewed allowlist (qa/allowed-changes.json): documented UI additions / brand-pun removals.
+  const allow = ALLOW[page] || { added: [], removed: [] };
+  const allowAll = ALLOW['*'] || { added: [], removed: [] };
+  const okAdd = new Set([...(allow.added || []), ...(allowAll.added || [])].map(norm));
+  const okRem = new Set([...(allow.removed || []), ...(allowAll.removed || [])].map(norm));
+  r.allowlisted = [];
+  removed = removed.filter((b) => (okRem.has(b) ? (r.allowlisted.push(`- ${b}`), false) : true));
+  added = added.filter((a) => (okAdd.has(a) ? (r.allowlisted.push(`+ ${a}`), false) : true));
+
   r.removed = removed;
   r.added = added;
   if (removed.length || added.length) fail = true;
@@ -182,6 +195,7 @@ for (const [page, r] of Object.entries(report)) {
   for (const b of r.brand) console.log(`  brand[${b.variant}]  ${q(b.from)}  ->  ${q(b.to)}`);
   for (const b of r.brandPun) console.log(`  brand-pun  ${q(b.from)}  ->  ${b.to === null ? '(removed)' : q(b.to)}`);
   for (const m of r.minor) console.log(`  minor/ui(${m.kind})  ${m.from !== undefined ? `${q(m.from)} -> ${q(m.to)}` : m.removed !== undefined ? `- ${q(m.removed)}` : `+ ${q(m.added)}`}`);
+  for (const s of r.allowlisted || []) console.log(`  allowlisted  ${q(s)}`);
   for (const s of r.removed) console.log(`  REMOVED  ${q(s)}`);
   for (const s of r.added) console.log(`  ADDED    ${q(s)}`);
   for (const s of r.residualBrand) console.log(`  residual-ninja${flags.has('--strict-brand') ? ' (FAIL)' : ''}  ${q(s)}`);
