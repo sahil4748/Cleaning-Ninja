@@ -49,3 +49,9 @@ build*.log
 
 # Local-only stabilization archive; inventory and hashes are committed.
 /.local-evidence/
+
+# QA screenshots and Lighthouse output (local evidence, not shipped)
+qa/before/
+qa/after/
+qa/live/
+qa/lighthouse/

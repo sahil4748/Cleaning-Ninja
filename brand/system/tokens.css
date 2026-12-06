@@ -1,0 +1,268 @@
+/* =============================================================================
+   Gleamio Carpet Cleaning — design tokens (proposal, Agent C)
+   -----------------------------------------------------------------------------
+   One :root layer. Palette fixed from brand/palette-reference.jpg.
+   Every text/background pair used below is checked by brand/system/contrast.mjs
+   (results: qa/contrast.md). Do not add colours without adding a pair there.
+
+   HOW TO APPLY (Builder):
+   1. Paste the :root block + reduced-motion block into app/globals.css directly
+      after `@import "tailwindcss";` (or @import this file there).
+   2. Paste the `@theme inline` block into globals.css and DELETE the legacy
+      colour/font entries in the existing `@theme` that collide
+      (--color-ivory, --color-ink, --color-line, --color-cream, --color-olive*,
+      --color-charcoal*, --font-display, --font-body). See colour-map.md §5.
+   3. Font variables --g-font-display / --g-font-body come from next/font in
+      app/layout.tsx (see fonts.md). The legacy names --renewal-* and
+      --restoration-* are aliased here so section CSS needs no font edits.
+
+   RULES
+   - Royal Gold (--g-accent) is a FILL / LINE / ICON colour on light surfaces.
+     It is never text on paper, ivory or white (2.3:1 / 1.9:1 / 2.6:1).
+   - Gold text on light surfaces uses --g-text-gold (#725619, darkened from the
+     brief's #7F611F, which is only 4.08:1 on Ivory Stone).
+   - Text on any gold fill is navy (--g-accent-ink). White/paper on gold fails.
+   ============================================================================= */
+
+:root {
+  /* ---------------------------------------------------------------------------
+     1. Primitives (do not use directly in components; use semantic tokens)
+     --------------------------------------------------------------------------- */
+  --g-navy-950: #0A1426;           /* deep navy (reference) */
+  --g-navy-900: #111E33;           /* Midnight Navy (reference) */
+  --g-navy-800: #1B2A44;           /* raised navy surface, media fallback */
+  --g-navy-700: #2A3A57;           /* navy hover on dark, borders on dark */
+  --g-slate-600: #535C6E;          /* muted ink on light */
+  --g-stone-500: #7A7466;          /* form-field borders on light (UI 3:1) */
+  --g-sand-300: #BDB4A2;           /* muted ink on dark */
+
+  --g-gold-300: #DCC08A;           /* gold text/italic accent on dark & over media */
+  --g-gold-400: #D4B06A;           /* gold fill hover */
+  --g-gold-500: #C29A4B;           /* Royal Gold (reference) */
+  --g-gold-700: #725619;           /* text gold on light (brief #7F611F darkened) */
+  --g-gold-800: #5C4514;           /* text gold hover on light */
+
+  --g-ivory-500: #E6D7BD;          /* Ivory Stone (reference) */
+  --g-ivory-300: #EFE5D2;          /* soft band between paper and stone */
+  --g-paper: #F7F1E6;              /* paper (reference) */
+  --g-ivory-50: #FCF9F3;           /* card / field surface (replaces #fff) */
+
+  --g-red-700: #9B2F24;            /* error text/border on light */
+  --g-red-300: #E8A08F;            /* error text on dark */
+
+  /* RGB triplets for alpha compositing: rgb(var(--g-navy-950-rgb) / .6) */
+  --g-navy-950-rgb: 10 20 38;
+  --g-navy-900-rgb: 17 30 51;
+  --g-gold-500-rgb: 194 154 75;
+  --g-paper-rgb: 247 241 230;
+  --g-ivory-500-rgb: 230 215 189;
+  --g-red-700-rgb: 155 47 36;
+
+  /* ---------------------------------------------------------------------------
+     2. Semantic colour
+     --------------------------------------------------------------------------- */
+  /* Surfaces */
+  --g-bg: var(--g-paper);                      /* default light page background */
+  --g-bg-dark: var(--g-navy-900);              /* default dark band (nav solid-dark, care band) */
+  --g-bg-deep: var(--g-navy-950);              /* footer, media stage fallback, deepest band */
+  --g-surface: var(--g-ivory-50);              /* cards, inputs, dropdowns, solid nav */
+  --g-surface-alt: var(--g-ivory-500);         /* Ivory Stone band (approach/offers/legal aside) */
+  --g-surface-soft: var(--g-ivory-300);        /* quieter band when stone is too strong */
+  --g-surface-dark-raised: var(--g-navy-800);  /* panels on navy */
+
+  /* Ink */
+  --g-ink: var(--g-navy-900);                  /* body + headings on light */
+  --g-ink-muted: var(--g-slate-600);           /* secondary copy on light (>=4.74:1 incl. stone) */
+  --g-ink-on-dark: var(--g-paper);             /* body + headings on navy / over media */
+  --g-ink-on-dark-muted: var(--g-sand-300);    /* secondary copy on navy (>=6.99:1) */
+  --g-placeholder: var(--g-slate-600);         /* field placeholder on light surfaces */
+
+  /* Accent (gold) */
+  --g-accent: var(--g-gold-500);               /* CTA fill, rules, icons, active marks */
+  --g-accent-hover: var(--g-gold-400);         /* CTA fill hover (lighter; navy ink rises to 8.1:1) */
+  --g-accent-ink: var(--g-navy-900);           /* text/icon on gold fills */
+  --g-accent-tint: rgb(var(--g-gold-500-rgb) / 0.14);   /* active option / selected pill bg */
+  --g-accent-tint-strong: rgb(var(--g-gold-500-rgb) / 0.24);
+  --g-text-gold: var(--g-gold-700);            /* gold-coloured TEXT on paper/ivory/white */
+  --g-text-gold-hover: var(--g-gold-800);
+  --g-text-gold-on-dark: var(--g-gold-300);    /* gold-coloured TEXT on navy / over media */
+
+  /* Lines */
+  --g-line: rgb(var(--g-navy-900-rgb) / 0.14);          /* hairlines on light */
+  --g-line-strong: rgb(var(--g-navy-900-rgb) / 0.26);   /* list rules, toggles on light */
+  --g-line-on-dark: rgb(var(--g-ivory-500-rgb) / 0.18);
+  --g-line-on-dark-strong: rgb(var(--g-ivory-500-rgb) / 0.38);
+  --g-line-gold: rgb(var(--g-gold-500-rgb) / 0.55);     /* decorative gold rules */
+  --g-field-border: var(--g-stone-500);                 /* input borders: 3:1+ vs surface */
+
+  /* Focus */
+  --g-focus: var(--g-gold-700);                /* focus outline on light (6.1:1 on paper) */
+  --g-focus-on-dark: var(--g-gold-500);        /* focus outline on navy / over media (6.4:1) */
+  --g-focus-ring: rgb(var(--g-gold-500-rgb) / 0.28);   /* soft halo; never the only indicator */
+
+  /* Status */
+  --g-error: var(--g-red-700);
+  --g-error-on-dark: var(--g-red-300);
+  --g-error-bg: #F6E3DC;
+  --g-error-ring: rgb(var(--g-red-700-rgb) / 0.12);
+  --g-disabled-bg: #DDD3C1;
+  --g-disabled-ink: var(--g-slate-600);
+
+  /* Secondary (navy) button on light */
+  --g-btn-navy: var(--g-navy-900);
+  --g-btn-navy-hover: var(--g-navy-800);
+  --g-btn-navy-ink: var(--g-paper);
+
+  /* Media overlays (navy-based; replace all teal/charcoal scrims) */
+  --g-overlay-rgb: var(--g-navy-950-rgb);
+  --g-overlay-text-zone: rgb(var(--g-overlay-rgb) / 0.62);  /* min under body text on photos */
+  --g-overlay-soft: rgb(var(--g-overlay-rgb) / 0.35);
+  --g-overlay-glass: rgb(var(--g-overlay-rgb) / 0.55);     /* pill/chip/button glass on media */
+  --g-scrim-hero: linear-gradient(90deg, rgb(var(--g-overlay-rgb) / 0.66), rgb(var(--g-overlay-rgb) / 0) 60%),
+                  linear-gradient(0deg, rgb(var(--g-overlay-rgb) / 0.70), rgb(var(--g-overlay-rgb) / 0) 42%);
+  --g-scrim-bottom: linear-gradient(0deg, rgb(var(--g-overlay-rgb) / 0.86) 6%, rgb(var(--g-overlay-rgb) / 0.05) 62%);
+  --g-nav-solid: rgb(var(--g-paper-rgb) / 0.92);
+
+  /* Selection */
+  --g-selection-bg: var(--g-gold-500);
+  --g-selection-ink: var(--g-navy-900);
+
+  /* ---------------------------------------------------------------------------
+     3. Shadows (navy-tinted, never pure black/teal)
+     --------------------------------------------------------------------------- */
+  --g-shadow-xs: 0 1px 0 rgb(var(--g-navy-900-rgb) / 0.08);
+  --g-shadow-sm: 0 4px 12px rgb(var(--g-navy-950-rgb) / 0.10);
+  --g-shadow-md: 0 18px 40px -18px rgb(var(--g-navy-950-rgb) / 0.30);
+  --g-shadow-lg: 0 40px 90px -50px rgb(var(--g-navy-950-rgb) / 0.45);
+  --g-shadow-pop: 0 30px 70px -24px rgb(var(--g-navy-950-rgb) / 0.40);
+  --g-shadow-cta: 0 18px 36px -16px rgb(var(--g-gold-500-rgb) / 0.55);
+  --g-shadow-gold-inset: inset 0 1px 0 rgb(255 250 240 / 0.30);
+
+  /* ---------------------------------------------------------------------------
+     4. Radii
+     --------------------------------------------------------------------------- */
+  --g-radius-xs: 2px;     /* fields (restoration/carpet keep their crisp edge) */
+  --g-radius-sm: 4px;
+  --g-radius-md: 11px;    /* dropdown options */
+  --g-radius-lg: 14px;    /* quote fields */
+  --g-radius-xl: 22px;    /* cards, media frames */
+  --g-radius-2xl: clamp(28px, 4vw, 56px);   /* overlapping section tops */
+  --g-radius-pill: 999px;
+
+  /* ---------------------------------------------------------------------------
+     5. Spacing scale (4px base) + layout
+     --------------------------------------------------------------------------- */
+  --g-space-1: 4px;
+  --g-space-2: 8px;
+  --g-space-3: 12px;
+  --g-space-4: 16px;
+  --g-space-5: 20px;
+  --g-space-6: 24px;
+  --g-space-8: 32px;
+  --g-space-10: 40px;
+  --g-space-12: 48px;
+  --g-space-16: 64px;
+  --g-space-20: 80px;
+  --g-space-24: 96px;
+  --g-space-32: 128px;
+  --g-gutter: clamp(20px, 3.4vw, 56px);
+  --g-section-y: clamp(72px, 9vw, 150px);
+  --g-container: 1440px;
+  --g-tap-min: 44px;
+
+  /* ---------------------------------------------------------------------------
+     6. Typography (faces provided by next/font in app/layout.tsx)
+     --------------------------------------------------------------------------- */
+  --g-serif: var(--g-font-display), "Cormorant", "Iowan Old Style", Georgia, serif;
+  --g-sans: var(--g-font-body), system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  /* Legacy aliases: section CSS keeps working without edits */
+  --renewal-serif: var(--g-font-display);
+  --renewal-sans: var(--g-font-body);
+  --restoration-serif: var(--g-font-display);
+  --restoration-sans: var(--g-font-body);
+
+  --g-display-scale: 1.1;        /* multiply legacy Instrument Serif clamp() sizes */
+  --g-text-min-body: 16px;
+  --g-text-min-small: 14px;
+  --g-text-min-label: 12px;      /* uppercase tracked labels, weight >= 500 */
+  --g-tracking-label: 0.14em;
+  --g-tracking-display: -0.012em;
+  --g-leading-display: 0.98;
+
+  /* ---------------------------------------------------------------------------
+     7. Motion
+     --------------------------------------------------------------------------- */
+  --g-dur-instant: 120ms;
+  --g-dur-fast: 200ms;     /* hovers, colour changes */
+  --g-dur-base: 300ms;     /* buttons, field focus, chevrons */
+  --g-dur-slow: 500ms;     /* panels, accordions, nav solidify */
+  --g-dur-cinematic: 800ms;/* section reveals, hero copy */
+  --g-ease-standard: cubic-bezier(0.2, 0.7, 0.2, 1);   /* matches existing quote/restore curves */
+  --g-ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --g-ease-in-out: cubic-bezier(0.65, 0.05, 0.36, 1);
+  --g-ease-regal: cubic-bezier(0.32, 0.72, 0, 1);      /* slow-settle for gold rule draws */
+}
+
+/* Reduced motion: collapse durations so any CSS that consumes the tokens is
+   instant. globals.css already zeroes animation/transition durations globally;
+   this keeps token-driven JS (GSAP/Framer reading getComputedStyle) honest too. */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --g-dur-instant: 0ms;
+    --g-dur-fast: 0ms;
+    --g-dur-base: 0ms;
+    --g-dur-slow: 0ms;
+    --g-dur-cinematic: 0ms;
+  }
+}
+
+/* -----------------------------------------------------------------------------
+   Tailwind v4 mapping. `inline` makes utilities emit var(--g-*) so the :root
+   layer stays the single source of truth.
+   Utilities: bg-navy, bg-navy-deep, bg-navy-800, bg-paper, bg-ivory, bg-surface,
+   bg-gold, hover:bg-gold-light, text-ink, text-ink-muted, text-on-dark,
+   text-on-dark-muted, text-gold (ON DARK ONLY), text-gold-ink (on light),
+   border-line, border-line-dark, border-field, outline-focus, ring-focus,
+   font-display, font-body, shadow-card, rounded-card, ease-regal ...
+   ----------------------------------------------------------------------------- */
+@theme inline {
+  --color-navy: var(--g-navy-900);
+  --color-navy-deep: var(--g-navy-950);
+  --color-navy-800: var(--g-navy-800);
+  --color-navy-700: var(--g-navy-700);
+  --color-paper: var(--g-paper);
+  --color-ivory: var(--g-ivory-500);
+  --color-ivory-soft: var(--g-ivory-300);
+  --color-surface: var(--g-surface);
+  --color-gold: var(--g-gold-500);
+  --color-gold-light: var(--g-gold-400);
+  --color-gold-pale: var(--g-gold-300);
+  --color-gold-ink: var(--g-text-gold);
+  --color-gold-ink-hover: var(--g-text-gold-hover);
+  --color-ink: var(--g-ink);
+  --color-ink-muted: var(--g-ink-muted);
+  --color-on-dark: var(--g-ink-on-dark);
+  --color-on-dark-muted: var(--g-ink-on-dark-muted);
+  --color-line: var(--g-line);
+  --color-line-strong: var(--g-line-strong);
+  --color-line-dark: var(--g-line-on-dark);
+  --color-field: var(--g-field-border);
+  --color-focus: var(--g-focus);
+  --color-focus-dark: var(--g-focus-on-dark);
+  --color-error: var(--g-error);
+
+  --font-display: var(--g-serif);
+  --font-body: var(--g-sans);
+
+  --shadow-card: var(--g-shadow-lg);
+  --shadow-pop: var(--g-shadow-pop);
+  --shadow-cta: var(--g-shadow-cta);
+
+  --radius-card: var(--g-radius-xl);
+  --radius-field: var(--g-radius-lg);
+  --radius-pill: var(--g-radius-pill);
+
+  --ease-regal: var(--g-ease-regal);
+  --ease-standard: var(--g-ease-standard);
+}
